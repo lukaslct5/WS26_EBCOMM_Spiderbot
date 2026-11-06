@@ -2,6 +2,11 @@ Here are the our basic
 
 Workflow:
 
+Global Branch: test_main
+Status: current Branch verion
+
+
+
 
 ***** HowTo Push *****
 
@@ -9,3 +14,16 @@ Workflow:
 git add .                           //
 git commit -m "MESSAGE FOR US"      //
 git push                            //
+
+***** HowTo Pull *****
+// Able to pull from one branch to another
+git pull https://github.com/lukaslct5/WS26_EBCOMM_Spiderbot.git __branchName__
+
+***** HowTo get to Main *****
+The current state of the project is on the test_main
+First pull from the test main into your current branch, to confirm nothing breaks.
+Then AND ONLY THEN push to main. ONLY PUSH FROM test_main to main.
+Merge Conflicts and bugs get fixed on the test_main
+main is only for testing on hardware and working versions
+
+
