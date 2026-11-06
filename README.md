@@ -2,11 +2,26 @@
 
 Dog board wau wau
 
-Login data
+**********************
+***** DeviceName *****
+**********************
+spidey
+
+**********************
+***** Login data *****
+**********************
 Username: admin\
 PW:       admin
 
-SSH connections in cmd
+***********************
+***** Laptop Info *****
+***********************
+Name:   ART-Laptop 0431
+PW:     6(8755Tm
+
+**********************************
+***** SSH connections in cmd *****
+**********************************
 >ssh admin@spidey.local 
 >admin
 
