@@ -3,9 +3,9 @@ Here are the our basic
 Workflow:
 
 
-HowTo Push:
+***** HowTo Push *****
 
 1. First create a commit 
-
-git commit -m "MESSAGE FOR US"
-git push
+git add .                           //
+git commit -m "MESSAGE FOR US"      //
+git push                            //
