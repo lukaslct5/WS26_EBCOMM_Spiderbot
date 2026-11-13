@@ -62,7 +62,7 @@ int main(int argc, char *argv[])
 
   // checkBattery();
 
-  // moveLeg();
+  moveLeg();
 
 
   //servoCheck(); //enter: <channel 0..31> <angle 0..180> 
