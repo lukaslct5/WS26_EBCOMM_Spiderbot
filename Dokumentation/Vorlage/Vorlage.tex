@@ -1,0 +1,112 @@
+\documentclass{article}
+\usepackage[a4paper,left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage[hidelinks]{hyperref}
+\renewcommand*\contentsname{Inhaltsverzeichnis}
+\renewcommand*\listfigurename{Abbildungsverzeichnis}
+\renewcommand*\listtablename{Tabellenverzeichnis}
+\usepackage{helvet}
+\usepackage{xcolor}
+\usepackage{siunitx}
+\renewcommand{\familydefault}{\sfdefault}
+%\usepackage{fontspec}
+%\setmainfont{Arial}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{sectsty}
+\definecolor{FHblue}{rgb}{0,0.39,0.61}
+\definecolor{FHgreen}{rgb}{0.54,0.7,0.12}
+\definecolor{FHgrey}{rgb}{0.45,0.47,0.48}
+\sectionfont{\color{FHblue}}
+\subsectionfont{\color{FHgreen}}
+\subsubsectionfont{\color{FHgrey}}
+
+\usepackage{eso-pic}
+\newcommand\BackgroundPic{%
+\put(0,0){%
+\parbox[b][\paperheight]{\paperwidth}{%
+\vfill
+\centering
+\includegraphics[width=\paperwidth,height=\paperheight,%
+keepaspectratio]{CoverPageFHTW.jpg}%
+\vfill
+}}}
+\usepackage{siunitx}
+\begin{document}
+\AddToShipoutPicture*{\BackgroundPic}
+\sisetup{unit-font-command = \mathrm} %siunitx needs this to display units correctly
+
+
+\begin{titlepage}
+
+
+		\newcommand{\HRule}{\rule{\linewidth}{0.5mm}} % Defines a new command for the horizontal lines, change thickness here
+
+		\center % Center everything on the page
+
+		%----------------------------------------------------------------------------------------
+		%	LOGO SECTION
+		%----------------------------------------------------------------------------------------
+
+		\includegraphics[scale=0.4]{logo.png}\\[0.8cm]
+
+		%----------------------------------------------------------------------------------------
+		%	TITLE SECTION
+		%----------------------------------------------------------------------------------------
+
+		\HRule \\[0.4cm]
+		{ \huge \bfseries Arbeitstitel\\
+
+                  Beispiel: Messungen an einem Elektromagnet 
+		}% Title of your document
+		\HRule \\[1.5cm]
+		%----------------------------------------------------------------------------------------
+		%	AUTHOR SECTION
+		%----------------------------------------------------------------------------------------
+
+
+			\begin{flushleft} \large
+				\emph{Ausgef\"urt von: }\\
+								Thomas Beisteiner\\
+								Simon Deubler\\
+                                Clemens Escuyer\\
+                                Liam Jenkins\\
+
+
+
+                              \end{flushleft}
+
+                              	\begin{flushleft} \large
+				\emph{BegutachterIn: }\\
+                               Christian Kollmitzer
+
+			\end{flushleft}
+
+
+		%----------------------------------------------------------------------------------------
+		%	DATE SECTION
+		%----------------------------------------------------------------------------------------
+
+		{\large \today}\\[1.5cm] % Date, change the \today to a set date if you want to be precise
+                         % changed the spacing from 2cm to 1.5cm (G.Š.)
+
+		\vfill % Fill the rest of the page with whitespace
+
+	\end{titlepage}
+
+
+    \tableofcontents
+    \pagebreak
+    \section{Einleitung}
+    \section{Experimente}
+    \section{Diskussion}
+    \section{Zusammenfassung}
+
+\pagebreak
+\listoffigures
+\pagebreak
+\listoftables
+\pagebreak
+
+\end{document}
