@@ -1,254 +1,314 @@
 [
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\gcc.exe -g -o BCM2835\\CMakeFiles\\BCM2835.dir\\bcm2835_wrapper.c.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\BCM2835\\bcm2835_wrapper.c",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\BCM2835\\bcm2835_wrapper.c",
-  "output": "BCM2835\\CMakeFiles\\BCM2835.dir\\bcm2835_wrapper.c.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/BCM2835",
+  "command": "/usr/bin/cc    -o CMakeFiles/BCM2835.dir/bcm2835_wrapper.c.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835/bcm2835_wrapper.c",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835/bcm2835_wrapper.c",
+  "output": "lib/RaspiLib/BCM2835/CMakeFiles/BCM2835.dir/bcm2835_wrapper.c.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o smbus\\CMakeFiles\\smbus.dir\\src\\smbus.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\smbus\\src\\smbus.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\smbus\\src\\smbus.cpp",
-  "output": "smbus\\CMakeFiles\\smbus.dir\\src\\smbus.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/smbus",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/smbus.dir/src/smbus.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/src/smbus.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/src/smbus.cpp",
+  "output": "lib/RaspiLib/smbus/CMakeFiles/smbus.dir/src/smbus.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\RaspiLib.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\RaspiLib.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\RaspiLib.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\RaspiLib.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/RaspiLib.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/RaspiLib.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/RaspiLib.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/RaspiLib.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Pin.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Pin.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Pin.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Pin.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/Pin.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Pin.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Pin.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/Pin.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\RaspiBoard.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\RaspiBoard.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\RaspiBoard.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\RaspiBoard.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/RaspiBoard.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/RaspiBoard.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/RaspiBoard.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/RaspiBoard.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Utils.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Utils.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Utils.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Utils.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/Utils.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Utils.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Utils.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/Utils.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\I2C.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\I2C.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\I2C.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\I2C.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/I2C.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/I2C.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/I2C.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/I2C.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Quaternion.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Quaternion.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Quaternion.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Quaternion.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/Quaternion.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Quaternion.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Quaternion.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/Quaternion.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Vector3D.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Vector3D.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\Vector3D.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\Vector3D.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/Vector3D.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Vector3D.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/Vector3D.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/Vector3D.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -g -o RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\KalmanFilter.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\KalmanFilter.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLib\\src\\KalmanFilter.cpp",
-  "output": "RaspiLib\\CMakeFiles\\RaspiLib.dir\\src\\KalmanFilter.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLib",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -std=gnu++17 -o CMakeFiles/RaspiLib.dir/src/KalmanFilter.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/KalmanFilter.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/src/KalmanFilter.cpp",
+  "output": "lib/RaspiLib/RaspiLib/CMakeFiles/RaspiLib.dir/src/KalmanFilter.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\PCF8591.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\PCF8591.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\PCF8591.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\PCF8591.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/PCF8591.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/PCF8591.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/PCF8591.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/PCF8591.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\PCF8563.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\PCF8563.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\PCF8563.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\PCF8563.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/PCF8563.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/PCF8563.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/PCF8563.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/PCF8563.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\LCD_I2C.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\LCD_I2C.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\LCD_I2C.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\LCD_I2C.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/LCD_I2C.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/LCD_I2C.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/LCD_I2C.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/LCD_I2C.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\UltraSound.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\UltraSound.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\UltraSound.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\UltraSound.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/UltraSound.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/UltraSound.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/UltraSound.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/UltraSound.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\MPU6050.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\MPU6050.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\MPU6050.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\MPU6050.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/MPU6050.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/MPU6050.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/MPU6050.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/MPU6050.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\lcd.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\lcd.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\lcd.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\lcd.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/lcd.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/lcd.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/lcd.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/lcd.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\PCA9685.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\PCA9685.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\PCA9685.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\PCA9685.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/PCA9685.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/PCA9685.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/PCA9685.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/PCA9685.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\ADS7830.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\ADS7830.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\ADS7830.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\ADS7830.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/ADS7830.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/ADS7830.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/ADS7830.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/ADS7830.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\HTS221.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\HTS221.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\HTS221.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\HTS221.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/HTS221.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/HTS221.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/HTS221.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/HTS221.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -g -o RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\LPS25H.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\LPS25H.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiBlocks\\src\\LPS25H.cpp",
-  "output": "RaspiBlocks\\CMakeFiles\\RaspiBlocks.dir\\src\\LPS25H.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiBlocks",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -std=gnu++17 -o CMakeFiles/RaspiBlocks.dir/src/LPS25H.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/LPS25H.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/src/LPS25H.cpp",
+  "output": "lib/RaspiLib/RaspiBlocks/CMakeFiles/RaspiBlocks.dir/src/LPS25H.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -g -o Spider\\CMakeFiles\\Spider.dir\\src\\Spider.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Spider\\src\\Spider.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Spider\\src\\Spider.cpp",
-  "output": "Spider\\CMakeFiles\\Spider.dir\\src\\Spider.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Spider",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -std=gnu++17 -o CMakeFiles/Spider.dir/src/Spider.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/src/Spider.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/src/Spider.cpp",
+  "output": "lib/RaspiLib/Spider/CMakeFiles/Spider.dir/src/Spider.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -g -o Spider\\CMakeFiles\\Spider.dir\\src\\Leg.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Spider\\src\\Leg.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Spider\\src\\Leg.cpp",
-  "output": "Spider\\CMakeFiles\\Spider.dir\\src\\Leg.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Spider",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -std=gnu++17 -o CMakeFiles/Spider.dir/src/Leg.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/src/Leg.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/src/Leg.cpp",
+  "output": "lib/RaspiLib/Spider/CMakeFiles/Spider.dir/src/Leg.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -g -o Spider\\CMakeFiles\\Spider.dir\\src\\world.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Spider\\src\\world.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Spider\\src\\world.cpp",
-  "output": "Spider\\CMakeFiles\\Spider.dir\\src\\world.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Spider",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -std=gnu++17 -o CMakeFiles/Spider.dir/src/world.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/src/world.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/src/world.cpp",
+  "output": "lib/RaspiLib/Spider/CMakeFiles/Spider.dir/src/world.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o RaspiLibTest\\CMakeFiles\\RaspiLibTest.dir\\main.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLibTest\\main.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLibTest\\main.cpp",
-  "output": "RaspiLibTest\\CMakeFiles\\RaspiLibTest.dir\\main.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLibTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/RaspiLibTest.dir/main.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/main.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/main.cpp",
+  "output": "lib/RaspiLib/RaspiLibTest/CMakeFiles/RaspiLibTest.dir/main.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o RaspiLibTest\\CMakeFiles\\RaspiLibTest.dir\\BCDTest.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLibTest\\BCDTest.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\RaspiLibTest\\BCDTest.cpp",
-  "output": "RaspiLibTest\\CMakeFiles\\RaspiLibTest.dir\\BCDTest.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/RaspiLibTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/RaspiLibTest.dir/BCDTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/BCDTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLibTest/BCDTest.cpp",
+  "output": "lib/RaspiLib/RaspiLibTest/CMakeFiles/RaspiLibTest.dir/BCDTest.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o SpiderTest\\CMakeFiles\\SpiderTest.dir\\main.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\main.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\main.cpp",
-  "output": "SpiderTest\\CMakeFiles\\SpiderTest.dir\\main.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/SpiderTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/SpiderTest.dir/main.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/main.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/main.cpp",
+  "output": "lib/RaspiLib/SpiderTest/CMakeFiles/SpiderTest.dir/main.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o SpiderTest\\CMakeFiles\\SpiderTest.dir\\LegTest.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\LegTest.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\LegTest.cpp",
-  "output": "SpiderTest\\CMakeFiles\\SpiderTest.dir\\LegTest.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/SpiderTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/SpiderTest.dir/LegTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/LegTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/LegTest.cpp",
+  "output": "lib/RaspiLib/SpiderTest/CMakeFiles/SpiderTest.dir/LegTest.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o SpiderTest\\CMakeFiles\\SpiderTest.dir\\DummyCallback.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\DummyCallback.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\DummyCallback.cpp",
-  "output": "SpiderTest\\CMakeFiles\\SpiderTest.dir\\DummyCallback.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/SpiderTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/SpiderTest.dir/DummyCallback.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/DummyCallback.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/DummyCallback.cpp",
+  "output": "lib/RaspiLib/SpiderTest/CMakeFiles/SpiderTest.dir/DummyCallback.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o SpiderTest\\CMakeFiles\\SpiderTest.dir\\TransformationTest.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\TransformationTest.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\TransformationTest.cpp",
-  "output": "SpiderTest\\CMakeFiles\\SpiderTest.dir\\TransformationTest.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/SpiderTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/SpiderTest.dir/TransformationTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/TransformationTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/TransformationTest.cpp",
+  "output": "lib/RaspiLib/SpiderTest/CMakeFiles/SpiderTest.dir/TransformationTest.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o SpiderTest\\CMakeFiles\\SpiderTest.dir\\WalkTest.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\WalkTest.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\SpiderTest\\WalkTest.cpp",
-  "output": "SpiderTest\\CMakeFiles\\SpiderTest.dir\\WalkTest.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/SpiderTest",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Catch2 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/../Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/SpiderTest.dir/WalkTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/WalkTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/SpiderTest/WalkTest.cpp",
+  "output": "lib/RaspiLib/SpiderTest/CMakeFiles/SpiderTest.dir/WalkTest.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\main.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\main.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\main.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\main.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/main.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/main.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/main.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/main.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\blinker.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\blinker.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\blinker.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\blinker.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/blinker.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/blinker.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/blinker.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/blinker.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\lcdSample.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\lcdSample.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\lcdSample.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\lcdSample.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/lcdSample.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/lcdSample.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/lcdSample.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/lcdSample.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\adcSample.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\adcSample.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\adcSample.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\adcSample.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/adcSample.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/adcSample.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/adcSample.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/adcSample.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\RTCTest.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\RTCTest.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\RTCTest.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\RTCTest.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/RTCTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/RTCTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/RTCTest.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/RTCTest.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\USound.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\USound.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\USound.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\USound.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/USound.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/USound.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/USound.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/USound.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\GyroTest.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\GyroTest.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\GyroTest.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\GyroTest.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/GyroTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/GyroTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/GyroTest.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/GyroTest.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\PCA9685test.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\PCA9685test.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\PCA9685test.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\PCA9685test.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/PCA9685test.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/PCA9685test.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/PCA9685test.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/PCA9685test.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\sensehat.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\sensehat.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\sensehat.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\sensehat.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/sensehat.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/sensehat.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/sensehat.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/sensehat.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\servoCheck.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\servoCheck.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestApp\\src\\servoCheck.cpp",
-  "output": "Samples\\TestApp\\CMakeFiles\\TestApp.dir\\src\\servoCheck.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestApp",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestApp.dir/src/servoCheck.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/servoCheck.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestApp/src/servoCheck.cpp",
+  "output": "lib/RaspiLib/Samples/TestApp/CMakeFiles/TestApp.dir/src/servoCheck.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestSpider/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\TestSpider\\CMakeFiles\\TestSpider.dir\\main.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestSpider\\main.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\TestSpider\\main.cpp",
-  "output": "Samples\\TestSpider\\CMakeFiles\\TestSpider.dir\\main.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/TestSpider",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestSpider/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/TestSpider.dir/main.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestSpider/main.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/TestSpider/main.cpp",
+  "output": "lib/RaspiLib/Samples/TestSpider/CMakeFiles/TestSpider.dir/main.cpp.o"
 },
 {
-  "directory": "C:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build",
-  "command": "C:\\Strawberry\\c\\bin\\g++.exe -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/build -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/I2C-Test/$(PROJECT_SOURCE_DIR)/smbus/include -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/I2C-Test/inc -IC:/Users/lukas/Documents/EBCOM/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -g -o Samples\\I2C-Test\\CMakeFiles\\i2c-test.dir\\src\\main.cpp.obj -c C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\I2C-Test\\src\\main.cpp",
-  "file": "C:\\Users\\lukas\\Documents\\EBCOM\\WS26_EBCOMM_Spiderbot\\lib\\RaspiLib\\Samples\\I2C-Test\\src\\main.cpp",
-  "output": "Samples\\I2C-Test\\CMakeFiles\\i2c-test.dir\\src\\main.cpp.obj"
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib/Samples/I2C-Test",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/lib/RaspiLib -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/I2C-Test/$(PROJECT_SOURCE_DIR)/smbus/include -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/I2C-Test/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/i2c-test.dir/src/main.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/I2C-Test/src/main.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Samples/I2C-Test/src/main.cpp",
+  "output": "lib/RaspiLib/Samples/I2C-Test/CMakeFiles/i2c-test.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/GyroTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/GyroTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/GyroTest.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/GyroTest.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/PCA9685test.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/PCA9685test.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/PCA9685test.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/PCA9685test.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/RTCTest.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/RTCTest.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/RTCTest.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/RTCTest.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/USound.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/USound.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/USound.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/USound.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/adcSample.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/adcSample.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/adcSample.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/adcSample.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/blinker.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/blinker.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/blinker.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/blinker.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/lcdSample.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/lcdSample.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/lcdSample.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/lcdSample.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/main.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/main.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/main.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/main.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/sensehat.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/sensehat.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/sensehat.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/sensehat.cpp.o"
+},
+{
+  "directory": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/build/src",
+  "command": "/usr/bin/c++  -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/BCM2835 -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiLib/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/RaspiBlocks/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/Spider/inc -I/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/lib/RaspiLib/smbus/include -std=gnu++17 -o CMakeFiles/spiderbot.dir/servoCheck.cpp.o -c /home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/servoCheck.cpp",
+  "file": "/home/stefan-kos/FHTW/spiderbot/WS26_EBCOMM_Spiderbot/src/servoCheck.cpp",
+  "output": "src/CMakeFiles/spiderbot.dir/servoCheck.cpp.o"
 }
 ]
