@@ -15,6 +15,7 @@ list(APPEND EXTRA_INCLUDES ${PROJECT_SOURCE_DIR}/Spider/inc ${PROJECT_SOURCE_DIR
 add_subdirectory(RaspiLibTest)
 add_subdirectory(SpiderTest)
 
+add_subdirectory(Samples/aufstehen_test)
 add_subdirectory(Samples/TestApp)
 #add_subdirectory(Samples/BCM2835_direct)
 add_subdirectory(Samples/TestSpider)
