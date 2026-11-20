@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/i2c-test.dir/link.d "CMakeFiles/i2c-test.dir/src/main.cpp.o" -o i2c-test  ../../Spider/libSpider.a ../../RaspiBlocks/libRaspiBlocks.a ../../RaspiLib/libRaspiLib.a ../../BCM2835/libBCM2835.a ../../smbus/libsmbus.a
