@@ -11,8 +11,7 @@
 #include "USound.h"
 #include "GyroTest.h"
 
-//#include "PCA9685test.h"
-#include "aufstehen_test.h"
+#include "PCA9685test.h"
 
 #include "sensehat.h"
 #include "servoCheck.h"
