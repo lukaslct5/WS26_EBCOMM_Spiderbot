@@ -1,5 +1,4 @@
 #include <Spider.h>
-#include <iostream>
 
 using namespace PiLib;
 using namespace std;
@@ -10,7 +9,7 @@ int main(){
 
     Spider.Init();
 
-    if(Spider.Init == E_OK){
+    if(Spider.Init() == E_OK){
         Spider.LegsToIdle();
         if(Spider.LegsToIdle() == E_OK){
             Spider.Raise(25.0);
