@@ -11,9 +11,13 @@ int main(){
     Spider Spider;
 
     if(Spider.Init() == E_OK){
-        delay(5000); 
+        delay(2000); 
         //Spider.StretchLegs();
         Spider.Raise_Arthur();
+        delay(2000);
+        Spider.Init();
+        delay(2000);
+        Spider.raise(25.0);
 //        Spider.StretchLegMiddleSingle();
  //       Spider.StretchLegLeftBackSingle();
 
