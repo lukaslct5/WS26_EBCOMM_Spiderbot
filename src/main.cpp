@@ -16,8 +16,11 @@ int main(){
         Spider.StretchLegMiddleSingle();
         Spider.StretchLegLeftBackSingle();
 
-       cout << "Angle middle Left: " << Spider.StretchLegMiddleSingle() << endl;
-       cout << "Angle Leg Left: " << Spider.StretchLegLeftBackSingle() << endl;
+        middleHex = Spider.StretchLegMiddleSingle();
+        leftHex = Spider.StretchLegLeftBackSingle();
+
+       cout << "Angle middle Left: " << std::hex << middleHex << endl;
+       cout << "Angle Leg Left: " << std::hex << leftHex << endl;
        //cout << "legPosition: " << Spider.LegCoordinates()[0].X() << ", " << Spider.LegCoordinates()[0].Y() << ", " << Spider.LegCoordinates()[0].Z() << endl;
        cout <<  "Servor1 leg1 Ang: " << getAngles() << endl;
        cout <<  "Servor1 leg1 Pos: " << anglesToLegPosition() << endl;
