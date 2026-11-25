@@ -13,10 +13,12 @@ int main(){
 
     if(Spider.Init() == E_OK){
         delay(5000);
-        Spider.StretchLegsSingle();
-/*        if(Spider.LegsToIdle() == E_OK){
-            Spider.Raise(25.0);
-        }*/
+        Spider.StretchLegMiddleSingle();
+        Spider.StretchLegLeftBackSingle();
+
+       cout << "Angle middle Left: " << Spider.StretchLegMiddleSingle() << endl;
+       cout << "Angle Leg Left: " << Spider.StretchLegLeftBackSingle() << endl;
+       cout << "legPosition: " << Spider.LegCoordinates()[0].x() << ", " << Spider.LegCoordinates()[0].y() << endl;
     }
 
     return 0;

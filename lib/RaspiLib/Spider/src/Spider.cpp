@@ -118,8 +118,14 @@ ErrorCode Spider::StretchLegs()
   return E_OK;
 }
 
-ErrorCode Spider::StretchLegsSingle(){
+ErrorCode Spider::StretchLegMiddleSingle(){
   m_leftMiddle->stretch();
+
+  return E_OK;
+}
+
+ErrorCode Spider::StretchLegLeftBackSingle(){
+  m_leftBack->stretch();
 
   return E_OK;
 }

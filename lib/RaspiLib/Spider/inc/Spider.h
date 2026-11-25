@@ -53,7 +53,8 @@ namespace SpiderLib
 
       // move legs
       PiLib::ErrorCode StretchLegs();
-      PiLib::ErrorCode StretchLegsSingle();
+      PiLib::ErrorCode StretchLegMiddleSingle();
+      PiLib::ErrorCode StretchLegLeftBackSingle();
       PiLib::ErrorCode LegsToIdle();
 
       // inner functions
