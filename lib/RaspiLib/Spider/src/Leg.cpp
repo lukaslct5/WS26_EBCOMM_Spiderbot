@@ -43,7 +43,7 @@ ErrorCode Leg::setAngle(float inner, float middle, float outer)
 
 ErrorCode Leg::stretch()
 {
-  ErrorCode err = setAngle(90.,0.,0.);
+  ErrorCode err = setAngle(90.,90.,0.);
   if (err == E_OK)
     m_legPosition = anglesToLegPosition(getAngles());
 
