@@ -18,7 +18,7 @@ int main(){
 
        cout << "Angle middle Left: " << Spider.StretchLegMiddleSingle() << endl;
        cout << "Angle Leg Left: " << Spider.StretchLegLeftBackSingle() << endl;
-       cout << "legPosition: " << Spider.LegCoordinates()[0].x() << ", " << Spider.LegCoordinates()[0].y() << endl;
+       cout << "legPosition: " << Spider.LegCoordinates()[0].X() << ", " << Spider.LegCoordinates()[0].Y() << endl;
     }
 
     return 0;
