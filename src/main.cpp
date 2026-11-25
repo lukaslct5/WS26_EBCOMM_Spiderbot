@@ -16,6 +16,7 @@ int main(){
         //Spider.StretchLegMiddleSingle();
         //Spider.StretchLegLeftBackSingle();
 
+        //debugging
         cout << "legPosition 1: " << Spider.LegCoordinates()[0].X() << ", " << Spider.LegCoordinates()[0].Y() << ", " << Spider.LegCoordinates()[0].Z() << endl;
         cout << "legPosition 2: " << Spider.LegCoordinates()[1].X() << ", " << Spider.LegCoordinates()[1].Y() << ", " << Spider.LegCoordinates()[1].Z() << endl;
         cout << "legPosition 3: " << Spider.LegCoordinates()[2].X() << ", " << Spider.LegCoordinates()[2].Y() << ", " << Spider.LegCoordinates()[2].Z() << endl;
