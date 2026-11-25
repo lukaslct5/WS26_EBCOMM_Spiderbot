@@ -12,7 +12,9 @@ int main(){
 
     if(Spider.Init() == E_OK){
         delay(5000); 
-        Spider.StretchLegs();
+        //Spider.StretchLegs();
+        Spider.Raise();
+        Spider.moveLegs(m_legCoordinates);  
 //        Spider.StretchLegMiddleSingle();
  //       Spider.StretchLegLeftBackSingle();
 
