@@ -9,12 +9,11 @@ using namespace SpiderLib;
 
 int main(){
     Spider Spider;
-    PointArray m_legCoordinates;
 
     if(Spider.Init() == E_OK){
         delay(5000); 
         //Spider.StretchLegs();
-        Spider.Raise();
+        Spider.Raise(50);
         Spider.moveLegs(m_legCoordinates);  
 //        Spider.StretchLegMiddleSingle();
  //       Spider.StretchLegLeftBackSingle();
