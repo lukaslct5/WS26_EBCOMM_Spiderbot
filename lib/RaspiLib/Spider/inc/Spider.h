@@ -55,8 +55,8 @@ namespace SpiderLib
       PiLib::ErrorCode StretchLegs();
       PiLib::ErrorCode StretchLegMiddleSingle();
       PiLib::ErrorCode StretchLegLeftBackSingle();
+      PiLib::ErrorCode raiseManual();
       PiLib::ErrorCode LegsToIdle();
-      PiLib::ErrorCode Raise_Arthur();      
 
       // inner functions
       virtual PiLib::ErrorCode SetServoAngle(std::uint8_t channel, float angle) override;

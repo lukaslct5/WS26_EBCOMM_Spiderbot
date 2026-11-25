@@ -118,14 +118,21 @@ ErrorCode Spider::StretchLegs()
   return E_OK;
 }
 
-ErrorCode Spider::Raise_Arthur(){
-  m_leftMiddle->run();
-  m_rightMiddle->run();
-  m_leftBack->run();
-  m_rightBack->run();
-  m_leftFront->run();
-  m_rightFront->run();
+ErrorCode Spider::raiseManual()
+{
+  if (! m_Servo0) return E_NOT_INIT;
+
+  // if servos are init, we also have the legs
+  m_leftMiddle->stretch();
+  m_rightMiddle->stretch();
+  m_leftBack->stretch();
+  m_rightBack->stretch();
+  m_leftFront->stretch();
+  m_rightFront->stretch();
+
+  return E_OK;
 }
+
 
 ErrorCode Spider::StretchLegMiddleSingle(){
   m_leftMiddle->stretch();
