@@ -16,12 +16,13 @@ int main(){
         Spider.StretchLegMiddleSingle();
         Spider.StretchLegLeftBackSingle();
 
-        middleHex = Spider.StretchLegMiddleSingle();
-        leftHex = Spider.StretchLegLeftBackSingle();
+        float 0xmiddleHex = Spider.StretchLegMiddleSingle();
+        float 0xleftHex = Spider.StretchLegLeftBackSingle();
 
        cout << "Angle middle Left: " << std::hex << middleHex << endl;
        cout << "Angle Leg Left: " << std::hex << leftHex << endl;
-       cout << "legPosition: " << Spider.LegCoordinates()[0].X() << ", " << Spider.LegCoordinates()[0].Y() << ", " << Spider.LegCoordinates()[0].Z() << endl;
+       cout << "legPosition: " << Spider.LegCoordinates()[4].X() << ", " << Spider.LegCoordinates()[4].Y() << ", " << Spider.LegCoordinates()[4].Z() << endl;
+              cout << "legPosition: " << Spider.LegCoordinates()[5].X() << ", " << Spider.LegCoordinates()[5].Y() << ", " << Spider.LegCoordinates()[5].Z() << endl;
     }
 
     return 0;
