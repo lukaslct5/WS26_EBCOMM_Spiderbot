@@ -10,11 +10,9 @@ using namespace SpiderLib;
 int main(){
     Spider Spider;
 
-    Spider.Init();
-
     if(Spider.Init() == E_OK){
-        delay(5000);
-        Spider.Raise(80);
+        delay(5000); 
+        Spider.LegstoIdle();
 //        Spider.StretchLegMiddleSingle();
 //        Spider.StretchLegLeftBackSingle();
 
