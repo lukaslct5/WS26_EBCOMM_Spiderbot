@@ -30,6 +30,7 @@ namespace SpiderLib
       PiLib::ErrorCode setAngle(const PiLib::Vector3D &target) { return setAngle(target.X(), target.Y(), target.Z()); }
 
       PiLib::ErrorCode stretch();
+      PiLib::ErrorCode Manualraise();
       PiLib::ErrorCode idlePosition();
 
       // move the leg to the given leg position
