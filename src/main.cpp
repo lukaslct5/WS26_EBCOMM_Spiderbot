@@ -9,6 +9,7 @@ using namespace SpiderLib;
 
 int main(){
     Spider Spider;
+    PointArray m_legCoordinates;
 
     if(Spider.Init() == E_OK){
         delay(5000); 
