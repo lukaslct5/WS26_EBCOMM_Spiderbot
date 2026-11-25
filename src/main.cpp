@@ -10,6 +10,7 @@ int main(){
     Spider.Init();
 
     if(Spider.Init() == E_OK){
+        delay(5000);
         Spider.StretchLegsSingle();
 /*        if(Spider.LegsToIdle() == E_OK){
             Spider.Raise(25.0);
