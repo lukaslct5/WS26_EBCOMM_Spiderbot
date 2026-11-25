@@ -14,6 +14,7 @@ int main(){
         delay(5000); 
         //Spider.StretchLegs();
         Spider.Raise(25);
+        delay(2000);
         Spider.run(0,0);
 //        Spider.StretchLegMiddleSingle();
  //       Spider.StretchLegLeftBackSingle();
