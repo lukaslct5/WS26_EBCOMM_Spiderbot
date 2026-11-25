@@ -12,9 +12,9 @@ int main(){
 
     if(Spider.Init() == E_OK){
         delay(5000); 
-        Spider.LegstoIdle();
+        Spider.StretchLegs();
 //        Spider.StretchLegMiddleSingle();
-//        Spider.StretchLegLeftBackSingle();
+ //       Spider.StretchLegLeftBackSingle();
 
             cout << "legPosition 1: " << Spider.LegCoordinates()[0].X() << ", " << Spider.LegCoordinates()[0].Y() << ", " << Spider.LegCoordinates()[0].Z() << endl;
             cout << "legPosition 2: " << Spider.LegCoordinates()[1].X() << ", " << Spider.LegCoordinates()[1].Y() << ", " << Spider.LegCoordinates()[1].Z() << endl;
