@@ -118,6 +118,12 @@ ErrorCode Spider::StretchLegs()
   return E_OK;
 }
 
+ErrorCode Spider::StretchLegsSingle(){
+  m_leftMiddle->stretch();
+
+  return E_OK;
+}
+
 ErrorCode Spider::LegsToIdle()
 {
   if (! m_Servo0) return E_NOT_INIT;

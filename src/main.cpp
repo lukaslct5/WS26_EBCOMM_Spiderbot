@@ -10,12 +10,10 @@ int main(){
     Spider.Init();
 
     if(Spider.Init() == E_OK){
-        Spider.Raise(25.0);
-        /*
-                Spider.LegsToIdle();
+        Spider.StretchLegsSingle();
         if(Spider.LegsToIdle() == E_OK){
             Spider.Raise(25.0);
-        }*/
+        }
     }
 
     return 0;
