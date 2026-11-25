@@ -1,4 +1,6 @@
 #include <Spider.h>
+#include <iostream>
+#include <bcm2835.h>
 
 using namespace PiLib;
 using namespace std;
