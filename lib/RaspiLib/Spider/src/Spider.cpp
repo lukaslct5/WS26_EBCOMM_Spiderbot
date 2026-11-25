@@ -119,12 +119,12 @@ ErrorCode Spider::StretchLegs()
 }
 
 ErrorCode Spider::Raise_Arthur(){
-  m_leftMiddle->m_legCoordinates;
-  m_rightMiddle->m_legCoordinates;
-  m_leftBack->m_legCoordinates;
-  m_rightBack->m_legCoordinates;
-  m_leftFront->m_legCoordinates;
-  m_rightFront->m_legCoordinates;
+  m_leftMiddle->run();
+  m_rightMiddle->run();
+  m_leftBack->run();
+  m_rightBack->run();
+  m_leftFront->run();
+  m_rightFront->run();
 }
 
 ErrorCode Spider::StretchLegMiddleSingle(){
