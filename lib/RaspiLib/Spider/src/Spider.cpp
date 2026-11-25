@@ -123,12 +123,12 @@ ErrorCode Spider::raiseManual()
   if (! m_Servo0) return E_NOT_INIT;
 
   // if servos are init, we also have the legs
-  m_leftMiddle->stretch();
-  m_rightMiddle->stretch();
-  m_leftBack->stretch();
-  m_rightBack->stretch();
-  m_leftFront->stretch();
-  m_rightFront->stretch();
+  m_leftMiddle->Manualraise();
+  m_rightMiddle->Manualraise();
+  m_leftBack->Manualraise();
+  m_rightBack->Manualraise();
+  m_leftFront->Manualraise();
+  m_rightFront->Manualraise();
 
   return E_OK;
 }
