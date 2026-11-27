@@ -6,7 +6,7 @@
 #include <iostream>
 #include <stdbool.h>
 
-namespace SpiderLibSpider
+namespace SpiderLib 
 {
 
   const int Leg1Len = 33;
