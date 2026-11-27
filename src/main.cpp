@@ -11,7 +11,9 @@ using namespace PiLib;
 using namespace std;
 using namespace SpiderLib;
 
+
 void readLegData(){
+	Spider Spider;
 		/* Front Left */
         cout << "legPosition 1: " << Spider.LegCoordinates()[0].X() << ", " << Spider.LegCoordinates()[0].Y() 
 		<< ", " << Spider.LegCoordinates()[0].Z() << endl;
@@ -36,28 +38,22 @@ int main(){
     Spider Spider;
 
 	// create the two servo instances
-  	m_Servo0 = new PCA9685(0x41);
-  	m_Servo1 = new PCA9685(0x40);
+  	//m_Servo0 = new PCA9685(0x41);
+  	//m_Servo1 = new PCA9685(0x40);
 
 	// Legs Left; Left = true
-	Leg legLeftFront;
-	legLeftFront(std::uint8_t 15, std::uint8_t 14, std::uint8_t 13, true, this);
-	Leg legLeftMiddle;
-	legLeftMiddle(std::uint8_t 12, std::uint8_t 11, std::uint8_t 10, true, this);	
-	Leg legLeftRear;
-	legLeftRear(std::uint8_t 9, std::uint8_t 8, std::uint8_t 31, true, this);
+	SpiderLibSpider::Leg legLeftFront(15, 14, 13, true, &Spider);
+	SpiderLibSpider::Leg legLeftMiddle(12, 11,  10, true, &Spider);
+	SpiderLibSpider::Leg legLeftRear(9,8,31, true, &Spider);
 
 	// Legs Right
-	Leg legRightFront;
-	legRightFront(std::uint8_t 16, std::uint8_t 17, std::uint8_t 18, false, this);
-	Leg legRightMiddle;
-	legRightMiddle(std::uint8_t 19, std::uint8_t 20, std::uint8_t 21, false, this);
-	Leg legRightRear;
-	legRightRear(std::uint8_t 22, std::uint8_t 23, std::uint8_t 27, false, this);
+	SpiderLibSpider::Leg legRightFront( 16,  17, 18, false, &Spider);
+	SpiderLibSpider::Leg legRightMiddle( 19, 20, 21, false, &Spider);
+	SpiderLibSpider::Leg legRightRear( 19, 20, 21, false, &Spider);
 	
 	// set servo conditions
-  	m_Servo0->SetPWMFrequency(50);
-  	m_Servo1->SetPWMFrequency(50);
+  	//m_Servo0->SetPWMFrequency(50);
+  	//m_Servo1->SetPWMFrequency(50);
 
     if(Spider.Init() == E_OK){
         delay(2000); 

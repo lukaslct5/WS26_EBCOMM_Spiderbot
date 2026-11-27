@@ -1,12 +1,12 @@
 #pragma once
-
+#include "Spider.h"
 #include "SpiderServos.h"
-
 #include <Vector3D.h>
-
+#include <RaspiLib.h>
 #include <iostream>
+#include <stdbool.h>
 
-namespace SpiderLib
+namespace SpiderLibSpider
 {
 
   const int Leg1Len = 33;
