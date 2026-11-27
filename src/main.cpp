@@ -71,7 +71,7 @@ int main(){
      	// angle middle is neutral at 90
       	// angle outer is neutral at 0 (right) or 180 (left)
 		legLeftMiddle.setAngle(90, 20, 180);
-		legRightMiddel.setAngle(90,20,0);
+		legRightMiddle.setAngle(90,20,0);
 		
         //debugging
 		readLegData();
