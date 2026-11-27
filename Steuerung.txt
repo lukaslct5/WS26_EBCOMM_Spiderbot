@@ -1,0 +1,71 @@
+=====================================================================
+STEUERUNG SPIDER  (Header: <Spider.h>, Namespace: SpiderLib / PiLib)
+=====================================================================
+
+--- Grundgeruest -----------------------------------------------------
+#include <Spider.h>
+#include <RaspiLib.h>
+#include <Utils.h>
+using namespace PiLib;
+using namespace SpiderLib;
+
+Spider spider;                      // Objekt anlegen
+ErrorCode err = spider.Init();      // E_OK erwartet, Programm als root starten
+...
+RaspiLib::Shutdown();               // am Ende
+
+--- Start / Grundstellungen -----------------------------------------
+spider.Init();                      // startet alles, Beine in Idle
+spider.LegsToIdle();                // Grundstellung + Koerper hebt sich (aufstehen)
+spider.StretchLegs();               // alle Beine gestreckt (Kalibrierung)
+spider.StretchLegMiddleSingle();    // nur linkes Mittelbein strecken
+spider.StretchLegLeftBackSingle();  // nur linkes Hinterbein strecken
+spider.raiseManual();               // alle Beine Handstellung (90/20/50)
+spider.InitLegs();                  // interne Koordinaten zuruecksetzen (auch ohne Init)
+
+--- Hoehe ------------------------------------------------------------
+spider.Raise(25.f);                 // Hoehe -80..80 mm, Standard 25. NUR Koordinaten!
+spider.run(0.f, 0.f, 1000);         // wendet die neue Hoehe an
+
+--- Laufen (blockiert einen Zyklus) ---------------------------------
+spider.run(dx, dy, speed_ms, angle, gait);
+    dx, dy    mm pro Zyklus, max +-35
+    speed_ms  Zyklusdauer in ms, min. 64, Standard 1000
+    angle     Grad, != 0 dreht auf der Stelle (dx wird dann ignoriert)
+    gait      1 = Dreibein (Standard), 2 = ein Bein nach dem anderen
+    Rueckgabe: true = ok, false = abgebrochen (Hindernis, derzeit nie)
+
+spider.run(0.f,  20.f, 1000);       // vorwaerts   (Vorzeichen pruefen)
+spider.run(0.f, -20.f, 1000);       // rueckwaerts
+spider.run( 20.f, 0.f, 1000);       // seitwaerts rechts (pruefen)
+spider.run(-20.f, 0.f, 1000);       // seitwaerts links  (pruefen)
+spider.run(0.f, 0.f, 1000,  15.f);  // drehen +
+spider.run(0.f, 0.f, 1000, -15.f);  // drehen -
+spider.run(0.f, 20.f, 1000, 0.f, 2);// vorwaerts mit Gangart 2
+
+--- Einzelner Servo -------------------------------------------------
+spider.SetServoAngle(kanal, winkel);   // Kanal 0..31, Winkel 0..180
+    Kanal 0..15  -> PCA9685 0x41
+    Kanal 16..31 -> PCA9685 0x40
+
+--- Lesen -----------------------------------------------------------
+spider.LegCoordinates();            // aktuelle Fusskoordinaten (PointArray)
+
+--- Noch NICHT implementiert (tun nichts) -----------------------------
+spider.Walk(speed);   spider.Stop();   spider.Turn(angle);   spider.Reset();
+
+--- Sonstiges ---------------------------------------------------------
+Utils::delay_ms(ms);                // Wartezeit
+ErrorCode: E_OK = alles gut, sonst Fehler (E_NOT_INIT, E_INVALID_PARAM, ...)
+Jeder moveLegs()-Aufruf schreibt LegCoordinates.csv ins Arbeitsverzeichnis.
+
+--- Servo-Kanaele (Spider.md) -----------------------------------------
+Bein            Innen Mitte Aussen
+1 links vorne     15    14    13
+2 links mitte     12    11    10
+3 links hinten     9     8    31
+4 rechts vorne    16    17    18
+5 rechts mitte    19    20    21
+6 rechts hinten   22    23    27
+(Hinweis: Spider.cpp ordnet die Beine anders zu als Spider.md, dort sind
+ rechts/links vertauscht. Am Geraet pruefen.)
