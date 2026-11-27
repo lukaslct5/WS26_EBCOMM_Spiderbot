@@ -1,6 +1,7 @@
 #include "Leg.h"
 
 #include "SpiderServos.h"
+#include <stdint.h>
 
 #include <cmath>
 const float PI = 3.14159265f; 
@@ -9,7 +10,7 @@ using namespace SpiderLib;
 using namespace PiLib;
 using namespace std;
 
-Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 
+SpiderLib::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback): 
   m_inner(inner), m_middle(middle), m_outer(outer), m_left(left), m_callback(callback)
 { }
 
