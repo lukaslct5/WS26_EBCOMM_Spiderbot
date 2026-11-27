@@ -5,6 +5,7 @@
 
 #include <SpiderServos.h>
 #include <Leg.h>
+#include <PCA9685.h>
 
 using namespace PiLib;
 using namespace std;
@@ -32,24 +33,39 @@ void readLegData(){
 }
 
 int main(){
-    Spider spider;
+    Spider Spider;
 
-	// Legs Left
+	// create the two servo instances
+  	m_Servo0 = new PCA9685(0x41);
+  	m_Servo1 = new PCA9685(0x40);
+
+	// Legs Left; Left = true
 	Leg legLeftFront;
+	legLeftFront(std::uint8_t 15, std::uint8_t 14, std::uint8_t 13, true, this);
 	Leg legLeftMiddle;
+	legLeftMiddle(std::uint8_t 12, std::uint8_t 11, std::uint8_t 10, true, this);	
 	Leg legLeftRear;
+	legLeftRear(std::uint8_t 9, std::uint8_t 8, std::uint8_t 31, true, this);
 
 	// Legs Right
 	Leg legRightFront;
+	legRightFront(std::uint8_t 16, std::uint8_t 17, std::uint8_t 18, false, this);
 	Leg legRightMiddle;
+	legRightMiddle(std::uint8_t 19, std::uint8_t 20, std::uint8_t 21, false, this);
 	Leg legRightRear;
+	legRightRear(std::uint8_t 22, std::uint8_t 23, std::uint8_t 27, false, this);
+	
+	// set servo conditions
+  	m_Servo0->SetPWMFrequency(50);
+  	m_Servo1->SetPWMFrequency(50);
 
-    if(spider.Init() == E_OK){
+    if(Spider.Init() == E_OK){
         delay(2000); 
-        spider.raiseManual();
+        Spider.raiseManual();
         //Spider.StretchLegMiddleSingle();
         //Spider.StretchLegLeftBackSingle();
 
+		delay(1000);
 		// setAngle(float inner, float middle, float outer);
 		// angle inner is neutral at 90
      	// angle middle is neutral at 90
