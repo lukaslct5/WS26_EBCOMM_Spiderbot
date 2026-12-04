@@ -1,0 +1,45 @@
+set(leg1 "0x41 Kanal 15;0x41 Kanal 14;0x41 Kanal 13")
+set(leg2 "0x41 Kanal 12;0x41 Kanal 11;0x41 Kanal 10")
+set(leg3 "0x41 Kanal 9;0x41 Kanal 8;0x40 Kanal 15")
+set(leg4 "0x40 Kanal 0;0x40 Kanal 1;0x40 Kanal 2")
+set(leg5 "0x40 Kanal 3;0x40 Kanal 4;0x40 Kanal 5")
+set(leg6 "0x40 Kanal 6;0x40 Kanal 7;0x40 Kanal 11")
+
+foreach(leg RANGE 1 6)
+  if(leg LESS 4)
+    set(angles 90 157 116 90 143 114 80 143 114 100 143 114 90 157 116)
+  else()
+    set(angles 90 23 64 90 37 66 100 37 66 80 37 66 90 23 64)
+  endif()
+
+  set(expected "")
+  foreach(step RANGE 0 14)
+    math(EXPR joint "${step} % 3")
+    list(GET leg${leg} ${joint} channel)
+    list(GET angles ${step} angle)
+    string(APPEND expected "${channel} -> ${angle} Grad\n")
+  endforeach()
+
+  execute_process(COMMAND "${APP}" --dry-run "${leg}"
+    RESULT_VARIABLE status OUTPUT_VARIABLE output ERROR_VARIABLE error)
+  if(NOT status EQUAL 0 OR NOT output STREQUAL expected)
+    message(FATAL_ERROR "Bein ${leg}: Status ${status}\n${error}\nErwartet:\n${expected}\nAusgabe:\n${output}")
+  endif()
+endforeach()
+
+set(inputFile "${CMAKE_CURRENT_BINARY_DIR}/spidey-test-input.txt")
+file(WRITE "${inputFile}" "3\n")
+execute_process(COMMAND "${APP}" --dry-run INPUT_FILE "${inputFile}"
+  RESULT_VARIABLE status OUTPUT_VARIABLE output)
+file(REMOVE "${inputFile}")
+if(NOT status EQUAL 0 OR NOT output MATCHES "Bein \\(1-6\\): 0x41 Kanal 9")
+  message(FATAL_ERROR "Interaktive Beinauswahl fehlgeschlagen: ${output}")
+endif()
+
+foreach(invalid IN ITEMS 0 7 3x links)
+  execute_process(COMMAND "${APP}" --dry-run "${invalid}"
+    RESULT_VARIABLE status OUTPUT_VARIABLE output ERROR_VARIABLE error)
+  if(NOT status EQUAL 2 OR output MATCHES "Kanal" OR NOT error MATCHES "Beinnummer")
+    message(FATAL_ERROR "Ungueltige Eingabe ${invalid} nicht abgelehnt.")
+  endif()
+endforeach()

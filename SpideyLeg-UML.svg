@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 824" width="1560" height="824" role="img" aria-labelledby="title description">
+  <title id="title">SpideyLeg – Klassen und Dateien</title>
+  <desc id="description">UML-Übersicht im Querformat mit Einstieg, Beinsteuerung, I²C-Hardware sowie CMake und den beiden Tests.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 9 9" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#49647e" stroke-width="1.4"/>
+    </marker>
+    <style>
+      text {font-family:"Segoe UI",Arial,sans-serif;fill:#182a3d}
+      .heading {font-size:39px;font-weight:700;letter-spacing:-1px}
+      .subtitle {font-size:18px;fill:#506579}
+      .panel rect {stroke-width:1.3}
+      .panel text {font-size:17px;font-weight:700}
+      .panel.entry rect {fill:#edf4fb}
+      .panel.control rect {fill:#ebf5f0}
+      .panel.hardware rect {fill:#faf2e6}
+      .panel.build rect {fill:#f0f1f7}
+      .entry rect {stroke:#bed0e3}
+      .control rect {stroke:#b9d6c7}
+      .hardware rect {stroke:#decba9}
+      .build rect {stroke:#cfd3e6}
+      .test rect {stroke:#d9cde7}
+      .panel.entry text,.entry .kind {fill:#2d5a85}
+      .panel.control text,.control .kind {fill:#286449}
+      .panel.hardware text,.hardware .kind {fill:#79531d}
+      .panel.build text,.build .kind {fill:#4b517e}
+      .test .kind {fill:#6a4585}
+      .card rect {fill:white;stroke-width:1.35}
+      .kind {font-size:12px;font-weight:700;letter-spacing:.5px}
+      .card-title {font-family:Consolas,"Liberation Mono",monospace;font-size:17px;font-weight:700}
+      .detail {font-size:14px;fill:#3e5368}
+      .connector path {fill:none;stroke:#49647e;stroke-width:1.55;stroke-dasharray:5 4;stroke-linejoin:round}
+      .connector text {fill:#39546d;font-size:11.5px;text-anchor:middle}
+      .ownership path {stroke:#49647e;stroke-width:1.55}
+      .ownership text,.legend text {fill:#39546d;font-size:11.5px}
+    </style>
+  </defs>
+  <rect width="1560" height="824" fill="#fff"/>
+  <text class="heading" x="42" y="61">SpideyLeg</text>
+  <text class="subtitle" x="44" y="91">Klassen, Dateien und Verbindungen</text>
+  <g class="legend" transform="translate(1121 57)">
+    <path d="M0 0 H33" fill="none" stroke="#49647e" stroke-width="1.55" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+    <text x="42" y="4">Abhängigkeit / Aufruf</text>
+    <path d="M184 0 H216" stroke="#49647e" stroke-width="1.55"/>
+    <path d="M183 0 L190 -4 L197 0 L190 4 Z" fill="#49647e"/>
+    <text x="225" y="4">Komposition (besitzt)</text>
+  </g>
+  <g class="panel entry">
+    <rect x="42" y="126" width="310" height="386" rx="16"/>
+    <text x="64" y="156">Einstieg</text>
+  </g>
+  <g class="panel control">
+    <rect x="376" y="126" width="621" height="386" rx="16"/>
+    <text x="398" y="156">Beinsteuerung</text>
+  </g>
+  <g class="panel hardware">
+    <rect x="1021" y="126" width="497" height="386" rx="16"/>
+    <text x="1043" y="156">I²C und Hardware</text>
+  </g>
+  <g class="panel build">
+    <rect x="42" y="544" width="1476" height="248" rx="16"/>
+    <text x="64" y="574">Build und Tests</text>
+  </g>
+  <g class="connector">
+    <path d="M197 282 V331" marker-end="url(#arrow)"/>
+    <text x="207" y="313" style="text-anchor:start">ruft moveLeg() auf</text>
+    <path d="M404 387 H330" marker-end="url(#arrow)"/>
+    <text x="367" y="378">implementiert</text>
+    <path d="M546 332 V287" marker-end="url(#arrow)"/>
+    <text x="558" y="313" style="text-anchor:start">wählt ein Bein</text>
+    <path d="M688 388 H755" marker-end="url(#arrow)"/>
+    <text x="722" y="378">erzeugt</text>
+    <path d="M1162 285 V331" marker-end="url(#arrow)"/>
+    <text x="1174" y="312" style="text-anchor:start">implementiert</text>
+    <path d="M1278 230 H1339" marker-end="url(#arrow)"/>
+    <text x="1308" y="221">nutzt</text>
+    <path d="M1417 285 V331" marker-end="url(#arrow)"/>
+    <text x="1430" y="311" style="text-anchor:start">I²C</text>
+    <path d="M351 708 H425" marker-end="url(#arrow)"/>
+    <text x="388" y="698">startet</text>
+    <path d="M663 708 H754" marker-end="url(#arrow)"/>
+    <text x="708" y="698">registriert</text>
+    <path d="M545 654 V625 H1322 V653" marker-end="url(#arrow)"/>
+    <text x="980" y="615">baut Testprogramm</text>
+  </g>
+  <g class="ownership">
+    <path d="M973 388 H1045" fill="none"/>
+    <path d="M973 388 L981 383 L989 388 L981 393 Z" fill="#49647e"/>
+    <text x="995" y="378">besitzt</text>
+  </g>
+  <g class="card entry" transform="translate(65 177)">
+    <rect width="264" height="105" rx="10"/>
+    <text class="kind" x="15" y="21">Datei</text>
+    <text class="card-title" x="15" y="45">main.cpp</text>
+    <text class="detail" x="15" y="69">main() liest die Beinnummer.</text>
+  </g>
+  <g class="card entry" transform="translate(65 332)">
+    <rect width="264" height="110" rx="10"/>
+    <text class="kind" x="15" y="21">Header</text>
+    <text class="card-title" x="15" y="45">LegControl.h</text>
+    <text class="detail" x="15" y="69">moveLeg(legNumber, dryRun)</text>
+  </g>
+  <g class="card control" transform="translate(404 177)">
+    <rect width="284" height="109" rx="10"/>
+    <text class="kind" x="15" y="21">Struct</text>
+    <text class="card-title" x="15" y="45">Leg</text>
+    <text class="detail" x="15" y="69">channels[3], mirrored</text>
+  </g>
+  <g class="card control" transform="translate(404 332)">
+    <rect width="284" height="110" rx="10"/>
+    <text class="kind" x="15" y="21">Datei</text>
+    <text class="card-title" x="15" y="45">LegControl.cpp</text>
+    <text class="detail" x="15" y="69">moveLeg() und playMotion()</text>
+    <text class="detail" x="15" y="89">Gangfolge für das gewählte Bein</text>
+  </g>
+  <g class="card control" transform="translate(756 332)">
+    <rect width="217" height="143" rx="10"/>
+    <text class="kind" x="15" y="21">Klasse</text>
+    <text class="card-title" x="15" y="45">ServoBus</text>
+    <text class="detail" x="15" y="69">+ prepareController()</text>
+    <text class="detail" x="15" y="89">+ setAngle()</text>
+    <text class="detail" x="15" y="109">− configure50Hz()</text>
+  </g>
+  <g class="card hardware" transform="translate(1045 332)">
+    <rect width="233" height="143" rx="10"/>
+    <text class="kind" x="15" y="21">Klasse · I2cBus.h</text>
+    <text class="card-title" x="15" y="45">I2cBus</text>
+    <text class="detail" x="15" y="69">+ readByte() · writeByte()</text>
+    <text class="detail" x="15" y="89">+ writeBlock()</text>
+    <text class="detail" x="15" y="109">− selectAddress()</text>
+  </g>
+  <g class="card hardware" transform="translate(1045 177)">
+    <rect width="233" height="108" rx="10"/>
+    <text class="kind" x="15" y="21">Datei</text>
+    <text class="card-title" x="15" y="45">I2cBus.cpp</text>
+    <text class="detail" x="15" y="69">Linux-Implementierung</text>
+  </g>
+  <g class="card hardware" transform="translate(1340 177)">
+    <rect width="154" height="108" rx="10"/>
+    <text class="kind" x="15" y="21">Linux-I²C</text>
+    <text class="card-title" x="15" y="45">libi2c</text>
+    <text class="detail" x="15" y="69">/dev/i2c-1</text>
+  </g>
+  <g class="card hardware" transform="translate(1340 332)">
+    <rect width="154" height="143" rx="10"/>
+    <text class="kind" x="15" y="21">Hardware</text>
+    <text class="card-title" x="15" y="45">PCA9685-Shield</text>
+    <text class="detail" x="15" y="69">0x41 und 0x40</text>
+    <text class="detail" x="15" y="89">50 Hz PWM</text>
+    <text class="detail" x="15" y="109">6 Beine · je 3 Servos</text>
+  </g>
+  <g class="card build" transform="translate(69 654)">
+    <rect width="282" height="110" rx="10"/>
+    <text class="kind" x="15" y="21">Skripte</text>
+    <text class="card-title" x="15" y="45">Bash</text>
+    <text class="detail" x="15" y="69">build/SpideyLeg-Setup.sh</text>
+    <text class="detail" x="15" y="89">build/build-linux.sh</text>
+  </g>
+  <g class="card build" transform="translate(426 654)">
+    <rect width="237" height="110" rx="10"/>
+    <text class="kind" x="15" y="21">Build-Konfiguration</text>
+    <text class="card-title" x="15" y="45">CMakeLists.txt</text>
+    <text class="detail" x="15" y="69">spidey-leg</text>
+    <text class="detail" x="15" y="89">spidey-leg-i2c-test</text>
+  </g>
+  <g class="card test" transform="translate(755 654)">
+    <rect width="333" height="110" rx="10"/>
+    <text class="kind" x="15" y="21">CLI-Test</text>
+    <text class="card-title" x="15" y="45">tests/CheckMotion.cmake</text>
+    <text class="detail" x="15" y="69">Startet spidey-leg mit --dry-run.</text>
+    <text class="detail" x="15" y="89">Prüft Eingaben und alle 6 Beine.</text>
+  </g>
+  <g class="card test" transform="translate(1151 654)">
+    <rect width="342" height="110" rx="10"/>
+    <text class="kind" x="15" y="21">I²C-Test</text>
+    <text class="card-title" x="15" y="45">tests/CheckI2c.cpp</text>
+    <text class="detail" x="15" y="69">Ruft moveLeg() mit simuliertem I²C auf.</text>
+    <text class="detail" x="15" y="89">Prüft PWM-Register und Busfehler.</text>
+  </g>
+</svg>

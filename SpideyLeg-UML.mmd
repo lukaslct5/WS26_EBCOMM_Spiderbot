@@ -1,0 +1,81 @@
+---
+title: SpideyLeg – Klassen und Dateien
+---
+classDiagram
+    direction LR
+
+    class Build["CMakeLists.txt"] {
+        <<Build>>
+        spidey-leg
+        spidey-leg-i2c-test
+    }
+    class Scripts["Bash-Skripte"] {
+        <<Build>>
+        build/SpideyLeg-Setup.sh
+        build/build-linux.sh
+    }
+    class Main["main.cpp"] {
+        <<Datei>>
+        main()
+    }
+    class LegApi["LegControl.h"] {
+        <<Header>>
+        +moveLeg(int legNumber, bool dryRun) void
+    }
+    class LegImpl["LegControl.cpp"] {
+        <<Datei>>
+        moveLeg()
+        playMotion()
+    }
+    class Leg {
+        <<Struct>>
+        channels[3]
+        mirrored
+    }
+    class ServoBus {
+        +prepareController()
+        +setAngle()
+        -configure50Hz()
+    }
+    class I2cBus["I2cBus · I2cBus.h"] {
+        +readByte()
+        +writeByte()
+        +writeBlock()
+        -selectAddress()
+    }
+    class I2cImpl["I2cBus.cpp"] {
+        <<Datei>>
+        Linux-Implementierung
+    }
+    class LibI2c["libi2c · /dev/i2c-1"] {
+        <<Linux-I²C>>
+    }
+    class Shield["PCA9685-Shield"] {
+        <<Hardware>>
+        0x41 und 0x40 bei 50 Hz
+        6 Beine mit je 3 Servos
+    }
+    class MotionTest["tests/CheckMotion.cmake"] {
+        <<Test>>
+        Trockenlauf und Eingabeprüfung
+    }
+    class BusTest["tests/CheckI2c.cpp"] {
+        <<Test>>
+        PWM-Register und Busfehler
+    }
+
+    Scripts ..> Build : startet CMake und CTest
+    Build ..> Main : baut Programm
+    Build ..> MotionTest : registriert
+    Build ..> BusTest : baut Testprogramm
+    MotionTest ..> Main : startet CLI mit dry-run
+    Main ..> LegApi : bindet ein und ruft moveLeg auf
+    LegImpl ..> LegApi : implementiert moveLeg
+    LegImpl ..> Leg : wählt Kanäle und Spiegelung
+    LegImpl ..> ServoBus : erzeugt beim Hardwarelauf
+    ServoBus *-- I2cBus : besitzt
+    I2cImpl ..> I2cBus : implementiert Busmethoden
+    BusTest ..> LegApi : testet moveLeg
+    BusTest ..> I2cBus : liefert simulierte Busmethoden
+    I2cImpl ..> LibI2c : liest und schreibt Register
+    LibI2c ..> Shield : kommuniziert per I²C
