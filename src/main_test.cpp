@@ -1,4 +1,4 @@
-#include <Spider.h>
+/*#include <Spider.h>
 #include <iostream>
 #include <bcm2835.h>
 #include <cmath>
@@ -26,4 +26,4 @@ int main(){
     }
 
     return 0;
-}
+}*/
