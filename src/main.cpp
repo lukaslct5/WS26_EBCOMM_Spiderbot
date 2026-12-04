@@ -1,81 +1,68 @@
 #include <Spider.h>
-#include <bcm2835.h>
-#include "LegControl.h"
 
+#include <chrono>
 #include <exception>
 #include <iostream>
-#include <string>
 #include <string_view>
+#include <thread>
 
-using namespace PiLib;
-using namespace SpiderLib;
+namespace {
+using namespace std::chrono_literals;
+
+constexpr float standingHeightMm = 20.0f;
+constexpr float forwardMm = 15.0f;
+constexpr int cycleDurationMs = 1000;
+constexpr int gaitCycles = 3;
+constexpr int tripodGait = 1;
+}
 
 int main(int argc, char* argv[])
 {
-    const bool dryRun = argc > 1 && std::string_view(argv[1]) == "--dry-run";
-    const int firstArgument = dryRun ? 2 : 1;
-    const auto printUsage = [&] {
-        std::cout << "Aufruf: " << argv[0] << " [--dry-run] [1-6]\n"
-                  << "1 vorne links, 2 Mitte links, 3 hinten links\n"
-                  << "4 vorne rechts, 5 Mitte rechts, 6 hinten rechts\n";
-    };
-
-    if (argc == 2 && std::string_view(argv[1]) == "--help") {
-        printUsage();
+    const std::string_view option = argc == 2 ? argv[1] : "";
+    if (option == "--help") {
+        std::cout << "Aufruf: " << argv[0] << " [--dry-run]\n"
+                  << "Ohne Argument: aufstehen und automatisch " << gaitCycles
+                  << " Gangzyklen vorwaerts gehen.\n";
         return 0;
     }
 
-    if (argc > firstArgument + 1) {
-        printUsage();
+    const bool dryRun = option == "--dry-run";
+    if (argc != 1 && !dryRun) {
+        std::cerr << "Aufruf: " << argv[0] << " [--dry-run]\n";
         return 2;
     }
 
     try {
-        // Lukas: Beinauswahl und Bewegung.
-        const auto controlLeg = [&]() -> int {
-            std::string input;
-            if (argc == firstArgument) {
-                std::cout << "Bein (1-6): ";
-                std::getline(std::cin, input);
-            } else {
-                input = argv[firstArgument];
-            }
-
-            if (input.size() != 1 || input.front() < '1' || input.front() > '6') {
-                std::cerr << "Bitte eine Beinnummer von 1 bis 6 eingeben.\n";
-                printUsage();
-                return 2;
-            }
-
-            moveLeg(input.front() - '0', dryRun);
-            return 0;
-        };
-
-        // Dry-run: keine Initialisierung oder Aufstehbewegung.
-        if (dryRun) {
-            return controlLeg();
+        SpiderLib::Spider robot;
+        const auto init = dryRun ? robot.InitLegs() : robot.Init();
+        if (init != PiLib::E_OK) {
+            std::cerr << "Initialisierung fehlgeschlagen: " << init << '\n';
+            return 1;
+        }
+        if (!dryRun) {
+            std::this_thread::sleep_for(2s);
         }
 
-        // Arthur: Initialisierung und Aufstehen.
-        Spider Spider;
-        if (Spider.Init() == E_OK) {
-            delay(2000);
-            Spider.raiseManual();
-
-            // Arthur: Beinpositionen nach dem Aufstehen ausgeben.
-            for (int i = 0; i < 6; ++i) {
-                std::cout << "legPosition " << i + 1 << ": "
-                          << Spider.LegCoordinates()[i].X() << ", "
-                          << Spider.LegCoordinates()[i].Y() << ", "
-                          << Spider.LegCoordinates()[i].Z() << std::endl;
-            }
-
-            // Erst nach erfolgreichem Aufstehen: Lukas' Beinbewegung.
-            return controlLeg();
+        // Raise updates the foot coordinates. A zero-motion cycle applies that stance.
+        if (robot.Raise(standingHeightMm) != PiLib::E_OK || !robot.run(0.0f, 0.0f)) {
+            std::cerr << "Standposition konnte nicht gesetzt werden.\n";
+            return 1;
+        }
+        if (!dryRun) {
+            std::this_thread::sleep_for(750ms);
+        } else {
+            std::cout << "Trockenlauf ohne Servo-Ansteuerung. Koordinaten in LegCoordinates.csv.\n";
         }
 
-        std::cerr << "Spider.Init() fehlgeschlagen.\n";
-        return 1;
+        for (int cycle = 1; cycle <= gaitCycles; ++cycle) {
+            std::cout << "Gangzyklus " << cycle << '/' << gaitCycles << '\n';
+            if (!robot.run(0.0f, forwardMm, cycleDurationMs, 0.0f, tripodGait)) {
+                std::cerr << "Gangzyklus abgebrochen.\n";
+                return 1;
+            }
+        }
+        std::cout << "Gangsequenz abgeschlossen.\n";
+        return 0;
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;
