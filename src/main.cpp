@@ -41,16 +41,27 @@ int main(int argc, char* argv[])
         }
         if (!dryRun) {
             std::this_thread::sleep_for(2s);
+            const auto raised = robot.raiseManual();
+            if (raised != PiLib::E_OK) {
+                std::cerr << "Manuelles Aufstehen fehlgeschlagen: " << raised << '\n';
+                return 1;
+            }
+            std::this_thread::sleep_for(1500ms);
         }
 
         // Raise updates the foot coordinates. A zero-motion cycle applies that stance.
         if (robot.Raise(standingHeightMm) != PiLib::E_OK || !robot.run(0.0f, 0.0f)) {
             std::cerr << "Standposition konnte nicht gesetzt werden.\n";
+        // Keep the walking height without sending a second stand pose to the servos.
+        if (robot.Raise(standingHeightMm) != PiLib::E_OK) {
+            std::cerr << "Starthoehe fuer den Gang konnte nicht gesetzt werden.\n";
             return 1;
         }
         if (!dryRun) {
             std::this_thread::sleep_for(750ms);
         } else {
+        if (dryRun) {
+            robot.run(0.0f, 0.0f);
             std::cout << "Trockenlauf ohne Servo-Ansteuerung. Koordinaten in LegCoordinates.csv.\n";
         }
 
