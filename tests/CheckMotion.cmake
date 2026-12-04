@@ -27,6 +27,60 @@ foreach(leg RANGE 1 6)
   endif()
 endforeach()
 
+# Two counted steps plus the entry and settling transfers, with 18 channels per frame.
+execute_process(COMMAND "${APP}" --dry-run walk 2
+  RESULT_VARIABLE status OUTPUT_VARIABLE output ERROR_VARIABLE error)
+if(NOT status EQUAL 0)
+  message(FATAL_ERROR "Vorwaertsgang fehlgeschlagen: ${error}")
+endif()
+string(STRIP "${output}" output)
+string(REPLACE "\n" ";" commands "${output}")
+list(LENGTH commands commandCount)
+if(NOT commandCount EQUAL 882)
+  message(FATAL_ERROR "49 Bilder mit je 18 Servobefehlen erwartet, erhalten: ${commandCount}")
+endif()
+
+set(walkingChannels ${leg1} ${leg2} ${leg3} ${leg4} ${leg5} ${leg6})
+foreach(index RANGE 0 881)
+  math(EXPR channelIndex "${index} % 18")
+  list(GET walkingChannels ${channelIndex} channel)
+  list(GET commands ${index} command)
+  if(NOT command MATCHES "^${channel} -> ([0-9]+) Grad$" OR CMAKE_MATCH_1 GREATER 180)
+    message(FATAL_ERROR "Ungueltiger Servobefehl bei Index ${index}: ${command}")
+  endif()
+endforeach()
+
+# At the midpoint of each counted transfer, horizontal offsets are zero.
+# Compare the six middle servos to distinguish which tripod has lifted.
+set(shoulders18 164 158 164 22 16 22)
+set(shoulders30 158 164 158 16 22 16)
+foreach(frame IN ITEMS 18 30)
+  foreach(legIndex RANGE 0 5)
+    math(EXPR channelIndex "${legIndex} * 3 + 1")
+    math(EXPR commandIndex "${frame} * 18 + ${channelIndex}")
+    list(GET walkingChannels ${channelIndex} channel)
+    list(GET shoulders${frame} ${legIndex} angle)
+    list(GET commands ${commandIndex} command)
+    if(NOT command STREQUAL "${channel} -> ${angle} Grad")
+      message(FATAL_ERROR "Falsche Dreiergruppe hebt ab in Bild ${frame}: ${command}")
+    endif()
+  endforeach()
+endforeach()
+
+list(SUBLIST commands 0 18 firstStance)
+list(SUBLIST commands 864 18 lastStance)
+if(NOT firstStance STREQUAL lastStance)
+  message(FATAL_ERROR "Start- und Endstellung des Vorwaertsgangs sind verschieden.")
+endif()
+
+foreach(invalid IN ITEMS 0 -1 101 1.5 abc)
+  execute_process(COMMAND "${APP}" --dry-run walk "${invalid}"
+    RESULT_VARIABLE status OUTPUT_VARIABLE output ERROR_VARIABLE error)
+  if(NOT status EQUAL 2 OR output MATCHES "Kanal" OR NOT error MATCHES "Schrittzahl")
+    message(FATAL_ERROR "Ungueltige Schrittzahl ${invalid} nicht abgelehnt.")
+  endif()
+endforeach()
+
 set(inputFile "${CMAKE_CURRENT_BINARY_DIR}/spidey-test-input.txt")
 file(WRITE "${inputFile}" "3\n")
 execute_process(COMMAND "${APP}" --dry-run INPUT_FILE "${inputFile}"
