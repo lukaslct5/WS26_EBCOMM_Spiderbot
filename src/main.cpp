@@ -37,31 +37,47 @@ int main(int argc, char* argv[])
         const auto init = dryRun ? robot.InitLegs() : robot.Init();
         if (init != PiLib::E_OK) {
             std::cerr << "Initialisierung fehlgeschlagen: " << init << '\n';
+    SpiderLib::Spider robot;
+    const auto init = dryRun ? robot.InitLegs() : robot.Init();
+    if (init != PiLib::E_OK) {
+        std::cerr << "Initialisierung fehlgeschlagen: " << init << '\n';
+        return 1;
+    }
+    if (!dryRun) {
+        std::this_thread::sleep_for(2s);
+        const auto raised = robot.raiseManual();
+        if (raised != PiLib::E_OK) {
+            std::cerr << "Manuelles Aufstehen fehlgeschlagen: " << raised << '\n';
             return 1;
         }
         if (!dryRun) {
             std::this_thread::sleep_for(2s);
-            const auto raised = robot.raiseManual();
-            if (raised != PiLib::E_OK) {
-                std::cerr << "Manuelles Aufstehen fehlgeschlagen: " << raised << '\n';
-                return 1;
-            }
-            std::this_thread::sleep_for(1500ms);
         }
+        std::this_thread::sleep_for(1500ms);
+    }
 
         // Raise updates the foot coordinates. A zero-motion cycle applies that stance.
         if (robot.Raise(standingHeightMm) != PiLib::E_OK || !robot.run(0.0f, 0.0f)) {
             std::cerr << "Standposition konnte nicht gesetzt werden.\n";
-        // Keep the walking height without sending a second stand pose to the servos.
-        if (robot.Raise(standingHeightMm) != PiLib::E_OK) {
-            std::cerr << "Starthoehe fuer den Gang konnte nicht gesetzt werden.\n";
+    // Keep the walking height without sending a second stand pose to the servos.
+    if (robot.Raise(standingHeightMm) != PiLib::E_OK) {
+        std::cerr << "Starthoehe fuer den Gang konnte nicht gesetzt werden.\n";
+        return 1;
+    }
+    if (dryRun) {
+        robot.run(0.0f, 0.0f);
+        std::cout << "Trockenlauf ohne Servo-Ansteuerung. Koordinaten in LegCoordinates.csv.\n";
+    }
+
+    for (int cycle = 1; cycle <= gaitCycles; ++cycle) {
+        std::cout << "Gangzyklus " << cycle << '/' << gaitCycles << '\n';
+        if (!robot.run(0.0f, forwardMm, cycleDurationMs, 0.0f, tripodGait)) {
+            std::cerr << "Gangzyklus abgebrochen.\n";
             return 1;
         }
         if (!dryRun) {
             std::this_thread::sleep_for(750ms);
         } else {
-        if (dryRun) {
-            robot.run(0.0f, 0.0f);
             std::cout << "Trockenlauf ohne Servo-Ansteuerung. Koordinaten in LegCoordinates.csv.\n";
         }
 
@@ -78,4 +94,7 @@ int main(int argc, char* argv[])
         std::cerr << error.what() << '\n';
         return 1;
     }
+    std::cout << "Gangsequenz abgeschlossen.\n";
+    return 0;
+}
 }
