@@ -9,6 +9,10 @@ using namespace SpiderLib;
 using namespace PiLib;
 using namespace std;
 
+namespace {
+const Vector3D manualRaiseAngles(90.f, 20.f, 50.f);
+}
+
 Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 
   m_inner(inner), m_middle(middle), m_outer(outer), m_left(left), m_callback(callback)
 { }
@@ -52,11 +56,16 @@ ErrorCode Leg::stretch()
 
 ErrorCode Leg::Manualraise()
 {
-  ErrorCode err = setAngle(90.,20.,50.);
+  ErrorCode err = setAngle(manualRaiseAngles);
   if (err == E_OK)
     m_legPosition = anglesToLegPosition(getAngles());
 
   return err;
+}
+
+Vector3D Leg::manualRaisePosition()
+{
+  return anglesToLegPosition(manualRaiseAngles);
 }
 
 ErrorCode Leg::idlePosition()

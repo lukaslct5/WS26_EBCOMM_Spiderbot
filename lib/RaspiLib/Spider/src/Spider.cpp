@@ -86,6 +86,7 @@ ErrorCode Spider::InitLegs()
 {
   // we have 6 points
   m_legCoordinates.resize(6);
+  m_liftFoot = c_liftFoot;
 
   // set leg ccordinates
   m_legCoordinates[RightFront] = RightFrontPosition;
@@ -118,18 +119,29 @@ ErrorCode Spider::StretchLegs()
   return E_OK;
 }
 
-ErrorCode Spider::raiseManual()
+ErrorCode Spider::raiseManual(bool dryRun)
 {
-  if (! m_Servo0) return E_NOT_INIT;
+  if (m_legCoordinates.size() != 6 || (!dryRun && !m_Servo0)) return E_NOT_INIT;
 
-  // if servos are init, we also have the legs
-  m_leftMiddle->Manualraise();
-  m_rightMiddle->Manualraise();
-  m_leftBack->Manualraise();
-  m_rightBack->Manualraise();
-  m_leftFront->Manualraise();
-  m_rightFront->Manualraise();
+  const std::pair<LegPosition, Leg *> legs[] = {
+    {LeftMiddle, m_leftMiddle}, {RightMiddle, m_rightMiddle},
+    {LeftBack, m_leftBack}, {RightBack, m_rightBack},
+    {LeftFront, m_leftFront}, {RightFront, m_rightFront}
+  };
+  const Vector3D target = Leg::manualRaisePosition();
+  for (const auto &entry : legs)
+  {
+    if (!dryRun)
+    {
+      const ErrorCode error = entry.second->Manualraise();
+      if (error != E_OK) return error;
+    }
+    const Vector3D &position = dryRun ? target : entry.second->getLegPosition();
+    m_legCoordinates[entry.first] = WorldTransformation::LegToWorld(position, entry.first);
+  }
 
+  // In the manual stance, positive Z extends the leg toward the ground.
+  m_liftFoot = -c_liftFoot;
   return E_OK;
 }
 
@@ -244,6 +256,7 @@ void Spider::moveLegs(const PointArray &points)
 
 ErrorCode Spider::Raise(float value_mm)
 {
+  m_liftFoot = c_liftFoot;
   // check z coordinates and set to negative raise value
 
   if (value_mm < - 80.) value_mm = -80.;
@@ -377,7 +390,7 @@ void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition l
     {
       x = x + 8*delta.first;
       y = y + 8*delta.second;
-      z = z + c_liftFoot/c_steps * 8;
+      z = z + m_liftFoot/c_steps * 8;
     }
   }
   else if (part < 2*c_steps / 8)
@@ -389,14 +402,14 @@ void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition l
     }
     else
     {
-      z = z - c_liftFoot/c_steps * 8;
+      z = z - m_liftFoot/c_steps * 8;
     }
   }
   else if (part < 3*c_steps / 8)
   {
     if (isTriple1)
     {
-      z = z + c_liftFoot/c_steps * 8;
+      z = z + m_liftFoot/c_steps * 8;
     }
     else
     {
@@ -421,7 +434,7 @@ void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition l
   {
     if (isTriple1)
     {
-      z = z - c_liftFoot/c_steps * 8;
+      z = z - m_liftFoot/c_steps * 8;
     }
     else
     {
@@ -438,7 +451,7 @@ void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition l
     }
     else
     {
-      z = z + c_liftFoot/c_steps * 8;
+      z = z + m_liftFoot/c_steps * 8;
     }
   }
   else
@@ -453,7 +466,7 @@ void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition l
       x = x + 8*delta.first;
       y = y + 8*delta.second;
 
-      z = z - c_liftFoot/c_steps * 8;
+      z = z - m_liftFoot/c_steps * 8;
     }
   }
 
@@ -473,7 +486,7 @@ void Spider::calcStep2(PiLib::Vector3D &pos, const XYType &delta, LegPosition le
   {
     if (part < c_steps/18)
     {
-      z = z + 18* c_liftFoot/c_steps;
+      z = z + 18* m_liftFoot/c_steps;
     }
     else if (part < c_steps/9)
     {
@@ -482,7 +495,7 @@ void Spider::calcStep2(PiLib::Vector3D &pos, const XYType &delta, LegPosition le
     }
     else if (part < c_steps / 6)
     {
-      z = z - 18* c_liftFoot/c_steps;
+      z = z - 18* m_liftFoot/c_steps;
     }
   }
   else

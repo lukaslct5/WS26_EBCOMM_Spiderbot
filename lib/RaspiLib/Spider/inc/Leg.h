@@ -31,6 +31,7 @@ namespace SpiderLib
 
       PiLib::ErrorCode stretch();
       PiLib::ErrorCode Manualraise();
+      static PiLib::Vector3D manualRaisePosition();
       PiLib::ErrorCode idlePosition();
 
       // move the leg to the given leg position
@@ -46,7 +47,7 @@ namespace SpiderLib
 
       // transformation functions
       PiLib::Vector3D legPositionToAngles(const PiLib::Vector3D &position);
-      PiLib::Vector3D anglesToLegPosition(const PiLib::Vector3D &angles);
+      static PiLib::Vector3D anglesToLegPosition(const PiLib::Vector3D &angles);
 
       // make sure we do not cross borders ...
       float limit(float value, float vmin, float vmax)

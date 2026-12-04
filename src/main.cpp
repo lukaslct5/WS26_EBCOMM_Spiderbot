@@ -8,7 +8,6 @@
 namespace {
 using namespace std::chrono_literals;
 
-constexpr float standingHeightMm = 20.0f;
 constexpr float forwardMm = 15.0f;
 constexpr int cycleDurationMs = 1000;
 constexpr int gaitCycles = 3;
@@ -39,17 +38,11 @@ int main(int argc, char* argv[])
     }
     if (!dryRun) {
         std::this_thread::sleep_for(2s);
-        const auto raised = robot.raiseManual();
-        if (raised != PiLib::E_OK) {
-            std::cerr << "Manuelles Aufstehen fehlgeschlagen: " << raised << '\n';
-            return 1;
-        }
-        std::this_thread::sleep_for(1500ms);
     }
 
-    // Keep the walking height without sending a second stand pose to the servos.
-    if (robot.Raise(standingHeightMm) != PiLib::E_OK) {
-        std::cerr << "Starthoehe fuer den Gang konnte nicht gesetzt werden.\n";
+    const auto raised = robot.raiseManual(dryRun);
+    if (raised != PiLib::E_OK) {
+        std::cerr << "Manuelles Aufstehen fehlgeschlagen: " << raised << '\n';
         return 1;
     }
     if (dryRun) {

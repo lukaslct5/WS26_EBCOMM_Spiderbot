@@ -23,7 +23,8 @@ namespace SpiderLib
   class Spider : public SpiderServos
   {
     // lift the foot when moving
-    const float c_liftFoot = 15.0;
+    const float c_liftFoot = 15.0f;
+    float m_liftFoot = c_liftFoot;
     // the parts for one step cycle
     const int c_steps = 64;
 
@@ -55,7 +56,7 @@ namespace SpiderLib
       PiLib::ErrorCode StretchLegs();
       PiLib::ErrorCode StretchLegMiddleSingle();
       PiLib::ErrorCode StretchLegLeftBackSingle();
-      PiLib::ErrorCode raiseManual();
+      PiLib::ErrorCode raiseManual(bool dryRun = false);
       PiLib::ErrorCode LegsToIdle();
 
       // inner functions

@@ -39,5 +39,11 @@ Vector3D WorldTransformation::WorldToLeg(const Vector3D &wc, LegPosition which)
 
 Vector3D WorldTransformation::LegToWorld(const Vector3D &lc, LegPosition which)
 {
-  return Vector3D(0,0,0);
+  if (which < RightFront || which > LeftBack) return Vector3D(0,0,0);
+
+  const double angle = anglesForLegs[which] * PI / 180.;
+  const double x = lc.X() - xoffsetForLegs[which];
+  return Vector3D(x * cos(angle) - lc.Y() * sin(angle),
+                  x * sin(angle) + lc.Y() * cos(angle),
+                  lc.Z() - zoffsetForLegs[which]);
 }
