@@ -29,7 +29,7 @@ int main(int argc, char** argv) {
         return 1;
     }
     if (mode == "walk" || mode == "simulate") {
-        if (!spider.run(0, 10, 3000)) {
+        if (!spider.run(0, 10, 9000)) {
             std::cerr << "Walking failed: invalid target or servo communication error\n";
             return 1;
         }

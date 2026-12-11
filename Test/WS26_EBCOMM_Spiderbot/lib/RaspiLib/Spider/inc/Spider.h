@@ -23,7 +23,7 @@ namespace SpiderLib
   class Spider : public SpiderServos
   {
     // lift the foot when moving
-    const float c_liftFoot = 30.0;
+    const float c_liftFoot = 50.0;
     // the parts for one step cycle
     const int c_steps = 72;
 
@@ -44,11 +44,11 @@ namespace SpiderLib
       // speed -10 .. 0 .. 10
       // negative speed means walk back
       // speed 0 means stop
-      PiLib::ErrorCode Walk(int speed = 10);
+      PiLib::ErrorCode Walk(int speed = 5);
       PiLib::ErrorCode Stop() { return Walk(0);}
 
       // goto given height (0 is contact, 25 is default)
-      PiLib::ErrorCode Raise(float value_mm = 25.);
+      PiLib::ErrorCode Raise(float value_mm = 10.);
 
       // turn spider in clockwise direction, negative angle -> counterclockwise
       PiLib::ErrorCode Turn(int angle);
