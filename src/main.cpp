@@ -8,7 +8,7 @@
 namespace {
 using namespace std::chrono_literals;
 
-constexpr float forwardMm = 35.0f;
+constexpr float forwardMm = 30.0f;
 constexpr int cycleDurationMs = 1200;
 constexpr int gaitCycles = 10;
 constexpr int tripodGait = 1;
