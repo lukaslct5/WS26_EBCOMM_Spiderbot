@@ -445,9 +445,17 @@ auto lift = [&](float t)
                   * c_steps
                   * (progress(after) - progress(before));
 
-    float dz = swing
-               ? m_liftFoot * (lift(after) - lift(before))
-               : 0.f;
+    float liftFactor = 1.0f;
+
+if (leg == RightFront)
+{
+    liftFactor = 1.2f;
+}
+
+float dz = swing
+           ? m_liftFoot * liftFactor *
+             (lift(after) - lift(before))
+           : 0.f;
 
     pos = Vector3D(
         pos.X() + delta.first * shift,
