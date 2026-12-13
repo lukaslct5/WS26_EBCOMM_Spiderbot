@@ -404,33 +404,64 @@ bool Spider::run(float dx, float dy, int speed_ms, float angle, int gait)
   return true;
 }
 
-void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition leg, int part)
+void Spider::calcStep(Vector3D &pos, const XYType &delta,
+                      float Z, LegPosition leg, int part)
 {
-  // Three alternating swing phases: B half, A full, B half.
-  // Counters refer to 64 frames: 16 + 32 + 16.
-  const bool tripodA = (leg==RightFront || leg==RightBack || leg==LeftMiddle);
-  const int begin = part<16 ? 0 : part<48 ? 16 : 48;
-  const int frames = begin==16 ? 32 : 16;
-  const bool swing = (tripodA==(begin==16));
-  const float stride = begin==16 ? 1.f : 0.5f;
-  const auto smooth = [](float t) {
-    if(t<0.f) t=0.f;
-    if(t>1.f) t=1.f;
-    return 0.5f*(1.f-cos(PI*t));
-  };
-  // Move horizontally only during the raised plateau.
-  const auto progress = [&](float t) { return smooth((t-0.25f)*2.f); };
-  const auto lift = [&](float t) {
-    return t<0.25f ? smooth(t*4.f) :
-           t>0.75f ? smooth((1.f-t)*4.f) : 1.f;
-  };
-  float before=(part-begin)/static_cast<float>(frames);
-  float after=(part-begin+1)/static_cast<float>(frames);
-  float shift=(swing?1.f:-1.f)*stride*c_steps*(progress(after)-progress(before));
-  float dz=swing ? m_liftFoot*(lift(after)-lift(before)) : 0.f;
-  pos=Vector3D(pos.X()+delta.first*shift,
-               pos.Y()+delta.second*shift,
-               pos.Z()+dz);
+    const int frames = c_steps / 2;
+
+    bool isTripodA = (leg == RightFront ||
+                      leg == RightBack ||
+                      leg == LeftMiddle);
+
+    bool swing = (part < frames)
+                 ? isTripodA
+                 : !isTripodA;
+
+    const int phase = part % frames;
+
+    float before = phase / static_cast<float>(frames);
+    float after = (phase + 1) / static_cast<float>(frames);
+
+    // Sanfte Beschleunigung und Abbremsung
+    auto smooth = [](float t)
+    {
+        if (t < 0.f) t = 0.f;
+        if (t > 1.f) t = 1.f;
+
+        return 0.5f * (1.f - cos(PI * t));
+    };
+
+    // Horizontale Bewegung
+    auto progress = [&](float t)
+    {
+        return smooth((t - 0.25f) * 2.f);
+    };
+
+    // Vertikale Bewegung
+    auto lift = [&](float t)
+    {
+        if (t < 0.25f)
+            return smooth(t * 4.f);
+
+        if (t > 0.75f)
+            return smooth((1.f - t) * 4.f);
+
+        return 1.f;
+    };
+
+    float shift = (swing ? 1.f : -1.f)
+                  * c_steps
+                  * (progress(after) - progress(before));
+
+    float dz = swing
+               ? m_liftFoot * (lift(after) - lift(before))
+               : 0.f;
+
+    pos = Vector3D(
+        pos.X() + delta.first * shift,
+        pos.Y() + delta.second * shift,
+        pos.Z() + dz
+    );
 }
 
 void Spider::calcStep2(PiLib::Vector3D &pos, const XYType &delta, LegPosition leg, int part, bool other)
