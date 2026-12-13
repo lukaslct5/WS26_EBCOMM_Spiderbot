@@ -457,11 +457,11 @@ float dz = swing
              (lift(after) - lift(before))
            : 0.f;
 
-    float swingFactor = 0.6f;
+    float swingFactor = 1.0f;
 
 if (leg == RightFront)    // Kompensation für die Streckung des rechten vorderen beins!
 {
-    swingFactor = 1.0f;
+    swingFactor = 0.6f;
 }
 
 pos = Vector3D(
