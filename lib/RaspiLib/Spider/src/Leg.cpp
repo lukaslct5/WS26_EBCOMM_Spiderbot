@@ -10,7 +10,7 @@ using namespace PiLib;
 using namespace std;
 
 namespace {
-const Vector3D manualRaiseAngles(90.f, 40.f, 50.f);
+const Vector3D manualRaiseAngles(90.f, 20.f, 50.f);
 }
 
 Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 
@@ -26,16 +26,20 @@ ErrorCode Leg::setAngle(float inner, float middle, float outer)
   // inner servo is already recognized in transformation, delivers 90 for idle
   // middle must be corrected
 
+  if (!isfinite(inner) || !isfinite(middle) || !isfinite(outer)) return E_INVALID_PARAM;
   if (inner < 0.  || inner > 180.)  return E_INVALID_PARAM;
   if (middle < -90. || middle > 90.) return E_INVALID_PARAM;
   if (outer < 0.  || outer > 180.)  return E_INVALID_PARAM;
 
   if (m_callback)
   {
-    m_callback->SetServoAngle(m_inner, inner);
-    m_callback->SetServoAngle(m_middle, (float) ((m_left) ? 90. + middle : 90 - middle));
+    ErrorCode err = m_callback->SetServoAngle(m_inner, inner);
+    if (err != E_OK) return err;
+    err = m_callback->SetServoAngle(m_middle, (float) ((m_left) ? 90. + middle : 90 - middle));
+    if (err != E_OK) return err;
     // take care of left/right here
-    m_callback->SetServoAngle(m_outer, (float)((m_left) ? 180. - outer : outer));
+    err = m_callback->SetServoAngle(m_outer, (float)((m_left) ? 180. - outer : outer));
+    if (err != E_OK) return err;
 
     m_angles = Vector3D(inner, middle, outer);
 
@@ -77,11 +81,9 @@ ErrorCode Leg::idlePosition()
 ErrorCode Leg::gotoLegPosition(const Vector3D &pos)
 {
   Vector3D angles = legPositionToAngles(pos);
-
-  setAngle(angles);
-  // make sure we have the "real" position
+  ErrorCode err = setAngle(angles);
+  if (err != E_OK) return err;
   m_legPosition = anglesToLegPosition(angles);
-
   return E_OK;
 }
 
@@ -100,6 +102,8 @@ Vector3D Leg::legPositionToAngles(const Vector3D &position)
                      (position.Y() - proj_y) * (position.Y() - proj_y) + 
                      (position.Z() - proj_z) * (position.Z() - proj_z));
 
+  if (!isfinite(len23) || len23 < fabs(Leg2Len-Leg3Len)-0.001f || len23 > Leg2Len+Leg3Len+0.001f || position.X() < 0)
+    return Vector3D(NAN,NAN,NAN);
   float w = limit( (position.Z() - proj_z) / len23, -1., 1. );
   float v = limit( (Leg2Len*Leg2Len + len23*len23 - Leg3Len*Leg3Len)/(2*Leg2Len*len23), -1., 1.);
   float u = limit( (Leg2Len*Leg2Len + Leg3Len*Leg3Len-len23*len23)/(2*Leg2Len*Leg3Len), -1., 1.);

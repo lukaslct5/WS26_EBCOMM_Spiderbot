@@ -23,7 +23,7 @@ namespace SpiderLib
   class Spider : public SpiderServos
   {
     // lift the foot when moving
-    const float c_liftFoot = 40.0f;
+    const float c_liftFoot = 30.0f;
     float m_liftFoot = c_liftFoot;
     // the parts for one step cycle
     const int c_steps = 64;
@@ -34,8 +34,6 @@ namespace SpiderLib
 
       PiLib::ErrorCode Init();
       PiLib::ErrorCode Reset();
-
-          PiLib::ErrorCode TestMiddleLegs();    // Beine testen zwecks Kalibrierung
 
       // init leg positions - can be done without Init() -> for unit tests
       PiLib::ErrorCode InitLegs();
@@ -60,6 +58,7 @@ namespace SpiderLib
       PiLib::ErrorCode StretchLegLeftBackSingle();
       PiLib::ErrorCode raiseManual(bool dryRun = false);
       PiLib::ErrorCode LegsToIdle();
+      PiLib::ErrorCode TestMiddleLegs();
 
       // inner functions
       virtual PiLib::ErrorCode SetServoAngle(std::uint8_t channel, float angle) override;
@@ -101,7 +100,7 @@ namespace SpiderLib
       PointArray m_legCoordinates;
 
       // move legs to m_legCoordinates
-      void moveLegs(const PointArray &points);
+      PiLib::ErrorCode moveLegs(const PointArray &points);
 
       void calcStep(PiLib::Vector3D &pos, const XYType &delta, float Z, LegPosition leg, int part);
       void calcStep2(PiLib::Vector3D &pos, const XYType &delta, LegPosition leg, int part, bool other);

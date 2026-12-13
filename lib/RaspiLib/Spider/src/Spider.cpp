@@ -77,9 +77,7 @@ ErrorCode Spider::Init()
   }
 
   // and move legs to idle position
-  moveLegs(m_legCoordinates);
-
-  return E_OK;
+  return moveLegs(m_legCoordinates);
 }
 
 ErrorCode Spider::InitLegs()
@@ -199,62 +197,6 @@ ErrorCode Spider::SetServoAngle(uint8_t channel, float angle)
   return err;
 }
 
-// Test von Mittleren Beinen --------------------------------------------------------------
-ErrorCode Spider::TestMiddleLegs()
-{
-    if (!m_Servo0)
-        return E_NOT_INIT;
-
-    Leg* legs[] = {m_rightMiddle, m_leftMiddle};
-
-    for (Leg* leg : legs)
-    {
-        Vector3D start = leg->getLegPosition();
-
-        // Bein schrittweise um 30 mm anheben
-        for (int i = 0; i <= 30; i++)
-        {
-            Vector3D target(
-                start.X(),
-                start.Y(),
-                start.Z() - i
-            );
-
-            ErrorCode err = leg->gotoLegPosition(target);
-
-            if (err != E_OK)
-                return err;
-
-            Utils::delay_ms(40);
-        }
-
-        Utils::delay_ms(1000);
-
-        // Bein schrittweise wieder absenken
-        for (int i = 30; i >= 0; i--)
-        {
-            Vector3D target(
-                start.X(),
-                start.Y(),
-                start.Z() - i
-            );
-
-            ErrorCode err = leg->gotoLegPosition(target);
-
-            if (err != E_OK)
-                return err;
-
-            Utils::delay_ms(40);
-        }
-
-        Utils::delay_ms(1000);
-    }
-
-    return E_OK;
-}
-
-// TEST VON MITTLEREN BEINEN ---------------------------------------------------------
-
 void Spider::cleanup()
 {
   delete m_Servo0;
@@ -285,29 +227,69 @@ PiLib::ErrorCode Spider::Turn(int angle)
   return err;
 }
 
-void Spider::moveLegs(const PointArray &points)
+ErrorCode Spider::moveLegs(const PointArray &points)
 {
   static int count = 0;
+  if (points.size() != 6) return E_INVALID_PARAM;
+  PointArray local(6);
+  WorldTransformation::getLegCoordinates(points, local);
+  Leg model(0,0,0,false,nullptr);
+  // Validate all six targets before writing any servo command.
+  for (int i=0; i<6; ++i)
+  {
+    auto a = model.legPositionToAngles(local[i]);
+    if (!isfinite(a.X()) || !isfinite(a.Y()) || !isfinite(a.Z()) ||
+        a.X()<0 || a.X()>180 || a.Y()<-90 || a.Y()>90 ||
+        a.Z()<0 || a.Z()>180)
+    {
+      cerr << "Unreachable target for leg " << i << endl;
+      return E_INVALID_PARAM;
+    }
+  }
+  if (m_Servo0)
+  {
+    Leg* legs[] = {m_rightFront,m_rightMiddle,m_rightBack,
+                   m_leftFront,m_leftMiddle,m_leftBack};
+    for (int i=0; i<6; ++i)
+    {
+      auto err=legs[i]->gotoLegPosition(local[i]);
+      if (err!=E_OK)
+      {
+        cerr << "Servo error on leg " << i << ": " << err << endl;
+        return err;
+      }
+    }
+  }
+  dumpCoordinates(count++,points);
+  return E_OK;
+}
 
-  // for now just output coordinates in csv file
-  dumpCoordinates(count++, points);
-
-  // transform m_legCoordinates to leg positions
-  PointArray legPosition;
-  legPosition.resize(6);
-
-  WorldTransformation::getLegCoordinates(points, legPosition);
-
-  // can only doi that if we have real legs ...
-  if (!m_Servo0) return;
-
-  // then set each leg to the new position
-  m_leftFront->gotoLegPosition(legPosition[LeftFront]);
-  m_rightFront->gotoLegPosition(legPosition[RightFront]);
-  m_leftBack->gotoLegPosition(legPosition[LeftBack]);
-  m_rightBack->gotoLegPosition(legPosition[RightBack]);
-  m_leftMiddle->gotoLegPosition(legPosition[LeftMiddle]);
-  m_rightMiddle->gotoLegPosition(legPosition[RightMiddle]);
+ErrorCode Spider::TestMiddleLegs()
+{
+  if (!m_Servo0 || m_legCoordinates.size()!=6) return E_NOT_INIT;
+  const PointArray home=m_legCoordinates;
+  for (auto leg : {RightMiddle,LeftMiddle})
+  {
+    cout << (leg==RightMiddle ? "RightMiddle" : "LeftMiddle") << endl;
+    for (int axis=0; axis<2; ++axis)
+    {
+      for (int step=0; step<=60; ++step)
+      {
+        float t=step/60.f;
+        float amount=0.5f*(1.f-cos(2.f*PI*t));
+        PointArray target=home;
+        const auto& p=home[leg];
+        target[leg]=Vector3D(p.X(),p.Y()+(axis==1 ? 15.f*amount : 0.f),
+                             p.Z()+(axis==0 ? m_liftFoot*amount : 0.f));
+        auto err=moveLegs(target);
+        if(err!=E_OK) return err;
+        m_legCoordinates=target;
+        Utils::delay_ms(40);
+      }
+      Utils::delay_ms(500);
+    }
+  }
+  return E_OK;
 }
 
 ErrorCode Spider::Raise(float value_mm)
@@ -333,6 +315,7 @@ ErrorCode Spider::Raise(float value_mm)
 // later: return false if stopped
 bool Spider::run(float dx, float dy, int speed_ms, float angle, int gait)
 {
+  if (m_legCoordinates.size()!=6 || !isfinite(dx) || !isfinite(dy) || !isfinite(angle)) return false;
   // allow maximum move 35 mm per cycle 
   float x = limit(dx, -35, 35);
   float y = limit(dy, -35, 35);
@@ -364,8 +347,7 @@ bool Spider::run(float dx, float dy, int speed_ms, float angle, int gait)
 
   if (x == 0. && y == 0. && angle == 0.)
   {
-    moveLegs(m_legCoordinates);
-    return true;
+    return moveLegs(m_legCoordinates)==E_OK;
   }
 
   if (gait == 1)
@@ -379,7 +361,7 @@ bool Spider::run(float dx, float dy, int speed_ms, float angle, int gait)
       calcStep(point[LeftMiddle], xy[LeftMiddle], Z, LeftMiddle, j);
       calcStep(point[LeftBack], xy[LeftBack], Z, LeftBack, j);
 
-      moveLegs(point);
+      if (moveLegs(point)!=E_OK) return false;
       // make sure we know where our legs are if we break
       m_legCoordinates = point;
 
@@ -405,7 +387,7 @@ bool Spider::run(float dx, float dy, int speed_ms, float angle, int gait)
         calcStep2(point[LeftMiddle], xy[LeftMiddle], LeftMiddle, j, whichLeg[i] == LeftMiddle);
         calcStep2(point[LeftBack], xy[LeftBack], LeftBack, j, whichLeg[i] == LeftBack);
 
-        moveLegs(point);
+        if (moveLegs(point)!=E_OK) return false;
         // make sure we know where our legs are if we break
         m_legCoordinates = point;
 
@@ -424,109 +406,31 @@ bool Spider::run(float dx, float dy, int speed_ms, float angle, int gait)
 
 void Spider::calcStep(Vector3D &pos, const XYType &delta, float Z, LegPosition leg, int part)
 {
-  // make sure we do not violate borders
-  if (part < 0) part = 0;
-  if (part >= c_steps) part = c_steps-1;
-
-  float x = pos.X();
-  float y = pos.Y();
-  float z = pos.Z();
-
-  bool isTriple1 = (leg == RightFront || leg == RightBack || leg == LeftMiddle);
-
-  // movement happens in 8 categories
-  if (part < c_steps / 8)
-  {
-    if (isTriple1)
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-    else
-    {
-      x = x + 8*delta.first;
-      y = y + 8*delta.second;
-      z = z + m_liftFoot/c_steps * 8;
-    }
-  }
-  else if (part < 2*c_steps / 8)
-  {
-    if (isTriple1)
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-    else
-    {
-      z = z - m_liftFoot/c_steps * 8;
-    }
-  }
-  else if (part < 3*c_steps / 8)
-  {
-    if (isTriple1)
-    {
-      z = z + m_liftFoot/c_steps * 8;
-    }
-    else
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-  }
-  else if (part < 5*c_steps / 8)
-  {
-    if (isTriple1)
-    {
-      x = x + 8*delta.first;
-      y = y + 8*delta.second;
-    }
-    else
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-  }
-  else if (part < 6*c_steps / 8)
-  {
-    if (isTriple1)
-    {
-      z = z - m_liftFoot/c_steps * 8;
-    }
-    else
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-  }
-  else if (part < 7*c_steps / 8)
-  {
-    if (isTriple1)
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-    else
-    {
-      z = z + m_liftFoot/c_steps * 8;
-    }
-  }
-  else
-  {
-    if (isTriple1)
-    {
-      x = x - 4*delta.first;
-      y = y - 4*delta.second;
-    }
-    else
-    {
-      x = x + 8*delta.first;
-      y = y + 8*delta.second;
-
-      z = z - m_liftFoot/c_steps * 8;
-    }
-  }
-
-  pos = Vector3D(x, y, z);
+  // Three alternating swing phases: B half, A full, B half.
+  // Counters refer to 64 frames: 16 + 32 + 16.
+  const bool tripodA = (leg==RightFront || leg==RightBack || leg==LeftMiddle);
+  const int begin = part<16 ? 0 : part<48 ? 16 : 48;
+  const int frames = begin==16 ? 32 : 16;
+  const bool swing = (tripodA==(begin==16));
+  const float stride = begin==16 ? 1.f : 0.5f;
+  const auto smooth = [](float t) {
+    if(t<0.f) t=0.f;
+    if(t>1.f) t=1.f;
+    return 0.5f*(1.f-cos(PI*t));
+  };
+  // Move horizontally only during the raised plateau.
+  const auto progress = [&](float t) { return smooth((t-0.25f)*2.f); };
+  const auto lift = [&](float t) {
+    return t<0.25f ? smooth(t*4.f) :
+           t>0.75f ? smooth((1.f-t)*4.f) : 1.f;
+  };
+  float before=(part-begin)/static_cast<float>(frames);
+  float after=(part-begin+1)/static_cast<float>(frames);
+  float shift=(swing?1.f:-1.f)*stride*c_steps*(progress(after)-progress(before));
+  float dz=swing ? m_liftFoot*(lift(after)-lift(before)) : 0.f;
+  pos=Vector3D(pos.X()+delta.first*shift,
+               pos.Y()+delta.second*shift,
+               pos.Z()+dz);
 }
 
 void Spider::calcStep2(PiLib::Vector3D &pos, const XYType &delta, LegPosition leg, int part, bool other)
