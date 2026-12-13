@@ -449,7 +449,7 @@ auto lift = [&](float t)
 
 if (leg == RightFront)
 {
-    liftFactor = 1.2f;
+    liftFactor = 1.8f;
 }
 
 float dz = swing
