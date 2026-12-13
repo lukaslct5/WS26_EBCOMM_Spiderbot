@@ -10,7 +10,7 @@ using namespace PiLib;
 using namespace std;
 
 namespace {
-const Vector3D manualRaiseAngles(90.f, 20.f, 50.f);
+const Vector3D manualRaiseAngles(90.f, 40.f, 50.f);
 }
 
 Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 

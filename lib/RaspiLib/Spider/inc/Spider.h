@@ -23,7 +23,7 @@ namespace SpiderLib
   class Spider : public SpiderServos
   {
     // lift the foot when moving
-    const float c_liftFoot = 15.0f;
+    const float c_liftFoot = 40.0f;
     float m_liftFoot = c_liftFoot;
     // the parts for one step cycle
     const int c_steps = 64;
