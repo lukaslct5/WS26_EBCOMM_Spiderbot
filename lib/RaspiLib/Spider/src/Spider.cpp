@@ -457,11 +457,18 @@ float dz = swing
              (lift(after) - lift(before))
            : 0.f;
 
-    pos = Vector3D(
-        pos.X() + delta.first * shift,
-        pos.Y() + delta.second * shift,
-        pos.Z() + dz
-    );
+    float swingFactor = 1.0f;
+
+if (leg == RightFront)
+{
+    swingFactor = 0.8f;
+}
+
+pos = Vector3D(
+    pos.X() + delta.first * shift * swingFactor,
+    pos.Y() + delta.second * shift * swingFactor,
+    pos.Z() + dz
+);
 }
 
 void Spider::calcStep2(PiLib::Vector3D &pos, const XYType &delta, LegPosition leg, int part, bool other)
