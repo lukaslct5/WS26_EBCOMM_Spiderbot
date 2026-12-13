@@ -431,23 +431,15 @@ void Spider::calcStep(Vector3D &pos, const XYType &delta,
         return 0.5f * (1.f - cos(PI * t));
     };
 
-    // Horizontale Bewegung
     auto progress = [&](float t)
-    {
-        return smooth((t - 0.25f) * 2.f);
-    };
+{
+    return smooth(t);
+};
 
-    // Vertikale Bewegung
-    auto lift = [&](float t)
-    {
-        if (t < 0.25f)
-            return smooth(t * 4.f);
-
-        if (t > 0.75f)
-            return smooth((1.f - t) * 4.f);
-
-        return 1.f;
-    };
+auto lift = [&](float t)
+{
+    return 0.5f * (1.f - cos(2.f * PI * t));
+};
 
     float shift = (swing ? 1.f : -1.f)
                   * c_steps
