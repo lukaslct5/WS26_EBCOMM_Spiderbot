@@ -199,6 +199,62 @@ ErrorCode Spider::SetServoAngle(uint8_t channel, float angle)
   return err;
 }
 
+// Test von Mittleren Beinen --------------------------------------------------------------
+ErrorCode Spider::TestMiddleLegs()
+{
+    if (!m_Servo0)
+        return E_NOT_INIT;
+
+    Leg* legs[] = {m_rightMiddle, m_leftMiddle};
+
+    for (Leg* leg : legs)
+    {
+        Vector3D start = leg->getLegPosition();
+
+        // Bein schrittweise um 30 mm anheben
+        for (int i = 0; i <= 30; i++)
+        {
+            Vector3D target(
+                start.X(),
+                start.Y(),
+                start.Z() - i
+            );
+
+            ErrorCode err = leg->gotoLegPosition(target);
+
+            if (err != E_OK)
+                return err;
+
+            Utils::delay_ms(40);
+        }
+
+        Utils::delay_ms(1000);
+
+        // Bein schrittweise wieder absenken
+        for (int i = 30; i >= 0; i--)
+        {
+            Vector3D target(
+                start.X(),
+                start.Y(),
+                start.Z() - i
+            );
+
+            ErrorCode err = leg->gotoLegPosition(target);
+
+            if (err != E_OK)
+                return err;
+
+            Utils::delay_ms(40);
+        }
+
+        Utils::delay_ms(1000);
+    }
+
+    return E_OK;
+}
+
+// TEST VON MITTLEREN BEINEN ---------------------------------------------------------
+
 void Spider::cleanup()
 {
   delete m_Servo0;

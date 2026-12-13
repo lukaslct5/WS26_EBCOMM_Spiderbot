@@ -35,6 +35,8 @@ namespace SpiderLib
       PiLib::ErrorCode Init();
       PiLib::ErrorCode Reset();
 
+          PiLib::ErrorCode TestMiddleLegs();    // Beine testen zwecks Kalibrierung
+
       // init leg positions - can be done without Init() -> for unit tests
       PiLib::ErrorCode InitLegs();
 

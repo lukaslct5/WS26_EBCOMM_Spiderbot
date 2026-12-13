@@ -50,13 +50,10 @@ int main(int argc, char* argv[])
         std::cout << "Trockenlauf ohne Servo-Ansteuerung. Koordinaten in LegCoordinates.csv.\n";
     }
 
-    for (int cycle = 1; cycle <= gaitCycles; ++cycle) {
-        std::cout << "Gangzyklus " << cycle << '/' << gaitCycles << '\n';
-        if (!robot.run(0.0f, forwardMm, cycleDurationMs, 0.0f, tripodGait)) {
-            std::cerr << "Gangzyklus abgebrochen.\n";
-            return 1;
-        }
-    }
+    if (!dryRun)
+{
+    robot.TestMiddleLegs();
+}
     std::cout << "Gangsequenz abgeschlossen.\n";
     return 0;
 }
