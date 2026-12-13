@@ -449,7 +449,7 @@ auto lift = [&](float t)
 
 if (leg == RightFront)
 {
-    liftFactor = 1.8f;    // Kompensation für ein schwaches rechts vorderes Bein
+    liftFactor = 2.0f;    // Kompensation für ein schwaches rechts vorderes Bein
 }
 
 float dz = swing
