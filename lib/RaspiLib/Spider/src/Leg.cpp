@@ -194,6 +194,7 @@ ErrorCode Leg::setAngle(float inner, float middle, float outer)
                     << " | Max: " << maxAngle[legIndex]
                     << " | Ausschlag: " << angleRange
                     << " Grad"
+                    << "\n ========================="
                     << std::endl;
       }
 
