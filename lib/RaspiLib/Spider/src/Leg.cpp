@@ -3,6 +3,8 @@
 #include "SpiderServos.h"
 
 #include <cmath>
+#include <iostream>
+
 const float PI = 3.14159265f; 
 
 using namespace SpiderLib;
@@ -71,104 +73,147 @@ ErrorCode Leg::setAngle(float inner, float middle, float outer)
 //----------------------------------------------------------------------------------------------------
 
   // Ursprüngliche Sollwinkel für die Kinematik sichern
-const Vector3D requestedAngles(inner, middle, outer);
+  const Vector3D requestedAngles(inner, middle, outer);
 
-// Bein anhand des inneren Servokanals identifizieren
-int legIndex = -1;
+  // Bein anhand des inneren Servokanals identifizieren
+  int legIndex = -1;
 
-switch (m_inner)
-{
-    case 15: legIndex = 0; break; // Rechts vorne
-    case 12: legIndex = 1; break; // Rechts Mitte
-    case  9: legIndex = 2; break; // Rechts hinten
+  switch (m_inner)
+  {
+      case 15: legIndex = 0; break; // Rechts vorne
+      case 12: legIndex = 1; break; // Rechts Mitte
+      case  9: legIndex = 2; break; // Rechts hinten
 
-    case 16: legIndex = 3; break; // Links vorne
-    case 19: legIndex = 4; break; // Links Mitte
-    case 22: legIndex = 5; break; // Links hinten
-}
+      case 16: legIndex = 3; break; // Links vorne
+      case 19: legIndex = 4; break; // Links Mitte
+      case 22: legIndex = 5; break; // Links hinten
+  }
 
-// Individuelle Korrektur der drei Gelenkwinkel -----------------------------------------------------
-if (legIndex >= 0)
-{
-    const LegCalibration &cal = calibration[legIndex];
+  // Individuelle Korrektur der drei Gelenkwinkel -----------------------------------------------------
+  if (legIndex >= 0)
+  {
+      const LegCalibration &cal = calibration[legIndex];
 
-    // Horizontale Rotation korrigieren
-    inner = manualRaiseAngles.X()
-          + (inner - manualRaiseAngles.X()) * cal.innerFactor
-          + cal.innerOffset;
+      // Horizontale Rotation korrigieren
+      inner = manualRaiseAngles.X()
+            + (inner - manualRaiseAngles.X()) * cal.innerFactor
+            + cal.innerOffset;
 
-    // Mittleres Gelenk korrigieren
-    middle = manualRaiseAngles.Y()
-           + (middle - manualRaiseAngles.Y()) * cal.middleFactor
-           + cal.middleOffset;
+      // Mittleres Gelenk korrigieren
+      middle = manualRaiseAngles.Y()
+             + (middle - manualRaiseAngles.Y()) * cal.middleFactor
+             + cal.middleOffset;
 
-    // Äußeres Gelenk korrigieren
-    outer = manualRaiseAngles.Z()
-          + (outer - manualRaiseAngles.Z()) * cal.outerFactor
-          + cal.outerOffset;
-
-
-    // ===== HIER DIE WINKELÜBERPRÜFUNG EINFÜGEN =====
-
-    if (inner < cal.innerMin || inner > cal.innerMax)
-        return E_INVALID_PARAM;
-
-    if (middle < cal.middleMin || middle > cal.middleMax)
-        return E_INVALID_PARAM;
-
-    if (outer < cal.outerMin || outer > cal.outerMax)
-        return E_INVALID_PARAM;
-
-} // Ende der individuellen Kalibrierung ------------------------------------------------------------
+      // Äußeres Gelenk korrigieren
+      outer = manualRaiseAngles.Z()
+            + (outer - manualRaiseAngles.Z()) * cal.outerFactor
+            + cal.outerOffset;
 
 
-if (!isfinite(inner) || !isfinite(middle) || !isfinite(outer))
-    return E_INVALID_PARAM;
+      // Individuelle Winkelüberprüfung
 
-if (inner < 0. || inner > 180.)
-    return E_INVALID_PARAM;
+      if (inner < cal.innerMin || inner > cal.innerMax)
+          return E_INVALID_PARAM;
 
-if (middle < -90. || middle > 90.)
-    return E_INVALID_PARAM;
+      if (middle < cal.middleMin || middle > cal.middleMax)
+          return E_INVALID_PARAM;
 
-if (outer < 0. || outer > 180.)
-    return E_INVALID_PARAM;
+      if (outer < cal.outerMin || outer > cal.outerMax)
+          return E_INVALID_PARAM;
+
+  } // Ende der individuellen Kalibrierung ------------------------------------------------------------
+
+
+  // Globale Winkelüberprüfung
+  if (!isfinite(inner) || !isfinite(middle) || !isfinite(outer))
+      return E_INVALID_PARAM;
+
+  if (inner < 0. || inner > 180.)
+      return E_INVALID_PARAM;
+
+  if (middle < -90. || middle > 90.)
+      return E_INVALID_PARAM;
+
+  if (outer < 0. || outer > 180.)
+      return E_INVALID_PARAM;
+
 //---------------------------------------------------------------------------------------------------
 
-
-  if (!isfinite(inner) || !isfinite(middle) || !isfinite(outer)) return E_INVALID_PARAM;
-  if (inner < 0.  || inner > 180.)  return E_INVALID_PARAM;
-  if (middle < -90. || middle > 90.) return E_INVALID_PARAM;
-  if (outer < 0.  || outer > 180.)  return E_INVALID_PARAM;
-
   if (m_callback)
-{
-    ErrorCode err = m_callback->SetServoAngle(m_inner, inner);
-    if (err != E_OK) return err;
+  {
+      ErrorCode err = m_callback->SetServoAngle(m_inner, inner);
+      if (err != E_OK) return err;
 
-    // Debug-Ausgabe für den rechten vorderen inneren Servo
-    if (m_inner == 15)
-    {
-        std::cout << "Rechts vorne | "
-                  << "Sollwinkel: " << requestedAngles.X()
-                  << " Grad | "
-                  << "Kalibrierter Winkel: " << inner
-                  << " Grad"
-                  << std::endl;
-    }
 
-    err = m_callback->SetServoAngle(m_middle, (float) ((m_left) ? 90. + middle : 90 - middle));
-    if (err != E_OK) return err;
+      // ==============================================================
+      // DEBUG: WINKELÜBERWACHUNG ALLER SECHS INNEREN SERVOS
+      // ==============================================================
 
-    // take care of left/right here
-    err = m_callback->SetServoAngle(m_outer, (float)((m_left) ? 180. - outer : outer));
-    if (err != E_OK) return err;
+      // Kleinsten Winkel jedes Beins speichern
+      static float minAngle[6] =
+      {
+          180.f, 180.f, 180.f, 180.f, 180.f, 180.f
+      };
 
-    // Ursprüngliche Sollwinkel für die Kinematik beibehalten
-    m_angles = requestedAngles;
+      // Größten Winkel jedes Beins speichern
+      static float maxAngle[6] =
+      {
+          0.f, 0.f, 0.f, 0.f, 0.f, 0.f
+      };
 
-    return E_OK;
-}
+      // Bezeichnungen der sechs Beine
+      const char* legNames[6] =
+      {
+          "Rechts vorne",
+          "Rechts Mitte",
+          "Rechts hinten",
+          "Links vorne",
+          "Links Mitte",
+          "Links hinten"
+      };
+
+      if (legIndex >= 0)
+      {
+          // Kleinsten bisher angeforderten Winkel aktualisieren
+          if (inner < minAngle[legIndex])
+              minAngle[legIndex] = inner;
+
+          // Größten bisher angeforderten Winkel aktualisieren
+          if (inner > maxAngle[legIndex])
+              maxAngle[legIndex] = inner;
+
+          // Gesamten Rotationsausschlag berechnen
+          float angleRange =
+              maxAngle[legIndex] - minAngle[legIndex];
+
+          // Winkel im Terminal ausgeben
+          std::cout << legNames[legIndex]
+                    << " | Soll: " << requestedAngles.X()
+                    << " | Aktuell: " << inner
+                    << " | Min: " << minAngle[legIndex]
+                    << " | Max: " << maxAngle[legIndex]
+                    << " | Ausschlag: " << angleRange
+                    << " Grad"
+                    << std::endl;
+      }
+
+      // ==============================================================
+      // ENDE DEBUG
+      // ==============================================================
+
+
+      err = m_callback->SetServoAngle(m_middle, (float) ((m_left) ? 90. + middle : 90 - middle));
+      if (err != E_OK) return err;
+
+      // take care of left/right here
+      err = m_callback->SetServoAngle(m_outer, (float)((m_left) ? 180. - outer : outer));
+      if (err != E_OK) return err;
+
+      // Ursprüngliche Sollwinkel für die Kinematik beibehalten
+      m_angles = requestedAngles;
+
+      return E_OK;
+  }
 
   return E_NOT_INIT;
 }
@@ -228,6 +273,7 @@ Vector3D Leg::legPositionToAngles(const Vector3D &position)
 
   if (!isfinite(len23) || len23 < fabs(Leg2Len-Leg3Len)-0.001f || len23 > Leg2Len+Leg3Len+0.001f || position.X() < 0)
     return Vector3D(NAN,NAN,NAN);
+
   float w = limit( (position.Z() - proj_z) / len23, -1., 1. );
   float v = limit( (Leg2Len*Leg2Len + len23*len23 - Leg3Len*Leg3Len)/(2*Leg2Len*len23), -1., 1.);
   float u = limit( (Leg2Len*Leg2Len + Leg3Len*Leg3Len-len23*len23)/(2*Leg2Len*Leg3Len), -1., 1.);

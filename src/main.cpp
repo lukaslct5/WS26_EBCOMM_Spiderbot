@@ -10,7 +10,7 @@ using namespace std::chrono_literals;
 
 constexpr float forwardMm = 30.0f;
 constexpr int cycleDurationMs = 1200;
-constexpr int gaitCycles = 10;
+constexpr int gaitCycles = 3;
 constexpr int tripodGait = 1;
 }
 
