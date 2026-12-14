@@ -31,13 +31,13 @@ const LegCalibration calibration[6] =
     // Offsets:           Faktoren:
     // Inner Middle Outer Inner Middle Outer
 
-    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts vorne
+    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Rechts vorne
     {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts Mitte
-    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts hinten
+    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Rechts hinten
 
-    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Links vorne
+    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Links vorne
     {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Links Mitte
-    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}  // Links hinten
+    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}  // Links hinten
 };
 
 Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 
