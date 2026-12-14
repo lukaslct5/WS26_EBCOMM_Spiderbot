@@ -9,7 +9,7 @@ namespace {
 using namespace std::chrono_literals;
 
 constexpr float forwardMm = 30.0f;      // Horizontale auslenkung bis max. 35
-constexpr int cycleDurationMs = 1500;   // Geschwindigkeit der Gangzyklen in ms - 500, 1000, 1200 (standard), 2000, 30000
+constexpr int cycleDurationMs = 1200;   // Geschwindigkeit der Gangzyklen in ms - 500, 1000, 1200 (standard), 2000, 30000
 constexpr int gaitCycles = 10;          // Anzahl der Zyklen
 constexpr int tripodGait = 1;           //Gangart - 1 = Tripod (abwechseln) , 2 = Wave (nacheinander)
 }
