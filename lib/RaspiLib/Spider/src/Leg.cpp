@@ -46,7 +46,7 @@ const LegCalibration calibration[6] =
     // Inner Middle Outer Inner Middle Outer Inner    Middle    Outer
     //                                       Min Max  Min Max   Min Max
 
-    {0.f, 0.f, 0.f,       2.0f, 1.f, 0.6f,     0,180,  -90,90,   0,180}, // Rechts vorne
+    {0.f, 0.f, 0.f,       2.0f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Rechts vorne
     {0.f, 0.f, 0.f,       1.0f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Rechts Mitte
     {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Rechts hinten
 
