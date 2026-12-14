@@ -142,11 +142,24 @@ if (outer < 0. || outer > 180.)
   if (outer < 0.  || outer > 180.)  return E_INVALID_PARAM;
 
   if (m_callback)
-  {
+{
     ErrorCode err = m_callback->SetServoAngle(m_inner, inner);
     if (err != E_OK) return err;
+
+    // Debug-Ausgabe für den rechten vorderen inneren Servo
+    if (m_inner == 15)
+    {
+        std::cout << "Rechts vorne | "
+                  << "Sollwinkel: " << requestedAngles.X()
+                  << " Grad | "
+                  << "Kalibrierter Winkel: " << inner
+                  << " Grad"
+                  << std::endl;
+    }
+
     err = m_callback->SetServoAngle(m_middle, (float) ((m_left) ? 90. + middle : 90 - middle));
     if (err != E_OK) return err;
+
     // take care of left/right here
     err = m_callback->SetServoAngle(m_outer, (float)((m_left) ? 180. - outer : outer));
     if (err != E_OK) return err;
@@ -155,7 +168,7 @@ if (outer < 0. || outer > 180.)
     m_angles = requestedAngles;
 
     return E_OK;
-  }
+}
 
   return E_NOT_INIT;
 }
