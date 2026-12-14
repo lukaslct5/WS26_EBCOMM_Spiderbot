@@ -25,13 +25,13 @@ struct LegCalibration
     float outerFactor;    // Bewegungsausschlag des äußeren Gelenks
 };
 
-// Kalibrierungswerte für alle sechs Beine
+// Kalibrierungswerte für alle sechs Beine -------------------------------------------------------------------------
 const LegCalibration calibration[6] =
 {
     // Offsets:           Faktoren:
     // Inner Middle Outer Inner Middle Outer
 
-    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Rechts vorne
+    {0.f, 0.f, 0.f,       2.0f, 1.f, 1.f}, // Rechts vorne
     {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts Mitte
     {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Rechts hinten
 
@@ -39,6 +39,8 @@ const LegCalibration calibration[6] =
     {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Links Mitte
     {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}  // Links hinten
 };
+
+//------------------------------------------------------------------------------------------------------------------
 
 Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 
   m_inner(inner), m_middle(middle), m_outer(outer), m_left(left), m_callback(callback)
