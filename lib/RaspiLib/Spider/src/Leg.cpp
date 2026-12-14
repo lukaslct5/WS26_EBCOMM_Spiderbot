@@ -13,6 +13,33 @@ namespace {
 const Vector3D manualRaiseAngles(90.f, 20.f, 50.f);
 }
 
+// Individuelle Kalibrierungsparameter pro Bein
+struct LegCalibration
+{
+    float innerOffset;    // Korrektur der Grundrotation
+    float middleOffset;   // Korrektur des mittleren Gelenkwinkels
+    float outerOffset;    // Korrektur des äußeren Gelenkwinkels
+
+    float innerFactor;    // Stärke der Rotation
+    float middleFactor;   // Bewegungsausschlag des mittleren Gelenks
+    float outerFactor;    // Bewegungsausschlag des äußeren Gelenks
+};
+
+// Kalibrierungswerte für alle sechs Beine
+const LegCalibration calibration[6] =
+{
+    // Offsets:           Faktoren:
+    // Inner Middle Outer Inner Middle Outer
+
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts vorne
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts Mitte
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts hinten
+
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Links vorne
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Links Mitte
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}  // Links hinten
+};
+
 Leg::Leg(uint8_t inner, uint8_t middle, uint8_t outer, bool left, SpiderServos *callback) : 
   m_inner(inner), m_middle(middle), m_outer(outer), m_left(left), m_callback(callback)
 { }
@@ -25,6 +52,48 @@ ErrorCode Leg::setAngle(float inner, float middle, float outer)
   // inner servos and middle servos have offset of 90
   // inner servo is already recognized in transformation, delivers 90 for idle
   // middle must be corrected
+
+//----------------------------------------------------------------------------------------------------
+
+  // Ursprüngliche Sollwinkel für die Kinematik sichern
+const Vector3D requestedAngles(inner, middle, outer);
+
+// Bein anhand des inneren Servokanals identifizieren
+int legIndex = -1;
+
+switch (m_inner)
+{
+    case 15: legIndex = 0; break; // Rechts vorne
+    case 12: legIndex = 1; break; // Rechts Mitte
+    case  9: legIndex = 2; break; // Rechts hinten
+
+    case 16: legIndex = 3; break; // Links vorne
+    case 19: legIndex = 4; break; // Links Mitte
+    case 22: legIndex = 5; break; // Links hinten
+}
+
+// Individuelle Korrektur der drei Gelenkwinkel
+if (legIndex >= 0)
+{
+    const LegCalibration &cal = calibration[legIndex];
+
+    // Horizontale Rotation korrigieren
+    inner = manualRaiseAngles.X()
+          + (inner - manualRaiseAngles.X()) * cal.innerFactor
+          + cal.innerOffset;
+
+    // Mittleres Gelenk korrigieren
+    middle = manualRaiseAngles.Y()
+           + (middle - manualRaiseAngles.Y()) * cal.middleFactor
+           + cal.middleOffset;
+
+    // Äußeres Gelenk korrigieren
+    outer = manualRaiseAngles.Z()
+          + (outer - manualRaiseAngles.Z()) * cal.outerFactor
+          + cal.outerOffset;
+}
+//---------------------------------------------------------------------------------------------------
+
 
   if (!isfinite(inner) || !isfinite(middle) || !isfinite(outer)) return E_INVALID_PARAM;
   if (inner < 0.  || inner > 180.)  return E_INVALID_PARAM;
@@ -41,7 +110,8 @@ ErrorCode Leg::setAngle(float inner, float middle, float outer)
     err = m_callback->SetServoAngle(m_outer, (float)((m_left) ? 180. - outer : outer));
     if (err != E_OK) return err;
 
-    m_angles = Vector3D(inner, middle, outer);
+    // Ursprüngliche Sollwinkel für die Kinematik beibehalten
+    m_angles = requestedAngles;
 
     return E_OK;
   }
