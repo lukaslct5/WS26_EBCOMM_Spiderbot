@@ -16,28 +16,41 @@ const Vector3D manualRaiseAngles(90.f, 20.f, 50.f);
 // Individuelle Kalibrierungsparameter pro Bein
 struct LegCalibration
 {
-    float innerOffset;    // Korrektur der Grundrotation
-    float middleOffset;   // Korrektur des mittleren Gelenkwinkels
-    float outerOffset;    // Korrektur des äußeren Gelenkwinkels
+    // Korrektur der Grundstellung in Grad
+    float innerOffset;
+    float middleOffset;
+    float outerOffset;
 
-    float innerFactor;    // Stärke der Rotation
-    float middleFactor;   // Bewegungsausschlag des mittleren Gelenks
-    float outerFactor;    // Bewegungsausschlag des äußeren Gelenks
+    // Verstärkung des Bewegungsausschlags
+    float innerFactor;
+    float middleFactor;
+    float outerFactor;
+
+    // Individuelle Winkelgrenzen
+    float innerMin;
+    float innerMax;
+
+    float middleMin;
+    float middleMax;
+
+    float outerMin;
+    float outerMax;
 };
 
 // Kalibrierungswerte für alle sechs Beine -------------------------------------------------------------------------
 const LegCalibration calibration[6] =
 {
-    // Offsets:           Faktoren:
-    // Inner Middle Outer Inner Middle Outer
+    // Offsets:           Faktoren:          Winkelgrenzen:
+    // Inner Middle Outer Inner Middle Outer Inner    Middle    Outer
+    //                                       Min Max  Min Max   Min Max
 
-    {0.f, 0.f, 0.f,       2.0f, 1.f, 1.f}, // Rechts vorne
-    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Rechts Mitte
-    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Rechts hinten
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Rechts vorne
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Rechts Mitte
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Rechts hinten
 
-    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}, // Links vorne
-    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f}, // Links Mitte
-    {0.f, 0.f, 0.f,       1.5f, 1.f, 1.f}  // Links hinten
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Links vorne
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f,     0,180,  -90,90,   0,180}, // Links Mitte
+    {0.f, 0.f, 0.f,       1.f, 1.f, 1.f,     0,180,  -90,90,   0,180}  // Links hinten
 };
 
 //------------------------------------------------------------------------------------------------------------------
@@ -74,7 +87,7 @@ switch (m_inner)
     case 22: legIndex = 5; break; // Links hinten
 }
 
-// Individuelle Korrektur der drei Gelenkwinkel
+// Individuelle Korrektur der drei Gelenkwinkel -----------------------------------------------------
 if (legIndex >= 0)
 {
     const LegCalibration &cal = calibration[legIndex];
@@ -93,7 +106,33 @@ if (legIndex >= 0)
     outer = manualRaiseAngles.Z()
           + (outer - manualRaiseAngles.Z()) * cal.outerFactor
           + cal.outerOffset;
-}
+
+
+    // ===== HIER DIE WINKELÜBERPRÜFUNG EINFÜGEN =====
+
+    if (inner < cal.innerMin || inner > cal.innerMax)
+        return E_INVALID_PARAM;
+
+    if (middle < cal.middleMin || middle > cal.middleMax)
+        return E_INVALID_PARAM;
+
+    if (outer < cal.outerMin || outer > cal.outerMax)
+        return E_INVALID_PARAM;
+
+} // Ende der individuellen Kalibrierung ------------------------------------------------------------
+
+
+if (!isfinite(inner) || !isfinite(middle) || !isfinite(outer))
+    return E_INVALID_PARAM;
+
+if (inner < 0. || inner > 180.)
+    return E_INVALID_PARAM;
+
+if (middle < -90. || middle > 90.)
+    return E_INVALID_PARAM;
+
+if (outer < 0. || outer > 180.)
+    return E_INVALID_PARAM;
 //---------------------------------------------------------------------------------------------------
 
 
